@@ -1,8 +1,8 @@
 # Which AI Subscriptions Can You Replace With One App in 2026? (Pay Once, Runs on Your Own Devices)
 
-You can replace up to ten AI subscriptions with one app, Off Grid AI, and own it after one payment. **Private chat and images are free, and Off Grid AI Pro adds meeting notes without a bot, dictation, screen memory, time tracking, clipboard, a password vault, browser tasks and an email helper, for $34.99 once.**
+You can replace up to ten AI subscriptions with one app, Off Grid AI, and own it after one payment. **Private chat and images are free, and Off Grid AI Pro adds meeting notes without a bot, dictation, screen memory, time tracking, clipboard, a password vault, browser tasks and an email helper, for $59.99 once.**
 
-**[Get Pro for $34.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $59.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/today-bento-light-1760.webp" alt="Off Grid AI Today: the day's meetings, prep, follow-ups and time, on one screen." loading="lazy" />
@@ -30,15 +30,15 @@ You can replace up to ten AI subscriptions with one app, Off Grid AI, and own it
 | Browser and computer agent | [Claude Pro](https://claude.com/pricing), with Claude in Chrome | $20 a month, $200 a year | $600 | Pro. Web Use in Chrome or Firefox, Computer Use |
 | Email and calendar assistant | [Superhuman Business](https://superhuman.com/plans/mail) | $33 a member a month, billed yearly | $1,188 | Pro, partly. Reads mail and calendars, drafts in Chat |
 | Images and video | [Midjourney Basic](https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans) | $10 a month, $96 a year | $288 | Images free. Video with Pro |
-| **All ten** | | | **$5,075.25** | **Pro $34.99 once** |
+| **All ten** | | | **$5,075.25** | **Pro $59.99 once** |
 
-*Prices in US dollars from each product's own page on 14 November 2026, before tax. ChatGPT Plus also lists a built-in browser, so you may not pay for both it and Claude Pro. Off Grid AI's $34.99 is a limited-time lifetime price, down from $119.*
+*Prices in US dollars from each product's own page on 14 November 2026, before tax. ChatGPT Plus also lists a built-in browser, so you may not pay for both it and Claude Pro. Off Grid AI's $59.99 is a limited-time lifetime price, down from $119.*
 
 ## What a typical stack costs
 
 Few people pay for all ten. A common four is ChatGPT Plus, Granola, Wispr Flow and 1Password. That's $49.99 a month on their cheapest plans, and $1,799.64 over three years.
 
-Off Grid AI Pro is $34.99 once, and one key covers up to 5 of your devices. If you'd rather not pay up front, it's $7.99 a month. Local models have no usage fees, so the price stays the same however much you use it.
+Off Grid AI Pro is $59.99 once, and one key covers up to 5 of your devices. If you'd rather not pay up front, it's $7.99 a month. Local models have no usage fees, so the price stays the same however much you use it.
 
 That works because your own hardware does the AI work. Cloud apps pay for a server every time you ask them something, so their bill repeats. We explain the economics in [the case against cloud AI subscriptions](https://getoffgridai.co/writing/case-against-ai-subscriptions/).
 
@@ -70,13 +70,13 @@ OGAD needs a Mac with Apple silicon, Windows, or Linux on x64 with Ubuntu 24.04 
 ## FAQ
 
 **Which AI subscriptions can I replace with one app?**
-Off Grid AI covers private chat, meeting notes without a bot, dictation, screen memory, time tracking, clipboard history, a password vault, browser and computer tasks, an email helper, and image and video making. Chat and images are free. The rest come with Off Grid AI Pro for $34.99 once. The email helper only reads and drafts.
+Off Grid AI covers private chat, meeting notes without a bot, dictation, screen memory, time tracking, clipboard history, a password vault, browser and computer tasks, an email helper, and image and video making. Chat and images are free. The rest come with Off Grid AI Pro for $59.99 once. The email helper only reads and drafts.
 
 **Is there an AI app I can pay for once instead of monthly?**
-Yes. Off Grid AI Pro is $34.99 once, a limited-time price down from $119, for up to 5 devices, and it also comes as $7.99 a month. It can sell a one-time price because the models run on your own computer and phone, so each answer costs nobody a server bill.
+Yes. Off Grid AI Pro is $59.99 once, a limited-time price down from $119, for up to 5 devices, and it also comes as $7.99 a month. It can sell a one-time price because the models run on your own computer and phone, so each answer costs nobody a server bill.
 
 **What's the cheapest way to get meeting notes, dictation, screen memory and a private ChatGPT?**
-Off Grid AI. Private chat is free, and meetings, dictation and screen memory come with Pro for $34.99 once. Bought separately, Granola Business, Wispr Flow Pro, Screenpipe Basic and ChatGPT Plus cost $2,406 over three years at their own prices on 14 November 2026.
+Off Grid AI. Private chat is free, and meetings, dictation and screen memory come with Pro for $59.99 once. Bought separately, Granola Business, Wispr Flow Pro, Screenpipe Basic and ChatGPT Plus cost $2,406 over three years at their own prices on 14 November 2026.
 
 **Is Off Grid AI as good as ChatGPT Plus?**
 For everyday writing, summaries and questions about your files, a local model does the job. For the hardest reasoning and deep research, ChatGPT Plus runs OpenAI's GPT-6 models on OpenAI's servers, and a model on your computer is smaller. Off Grid AI keeps your chats on your device and adds memory of your own work.
