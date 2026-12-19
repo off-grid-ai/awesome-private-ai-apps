@@ -1,8 +1,8 @@
 # Best Dictation Apps With a One-Time Payment in 2026 (Lifetime Licences Compared, Works Offline)
 
-**If you want dictation that types into any app, works offline and costs one payment, get Off Grid AI Pro, because $59.99 once covers Mac, Windows and Linux on up to 5 devices.** If you only use one Apple silicon Mac and want the lowest paid price, VoiceInk is $25 once. If you want to pay nothing, Handy is free. Wispr Flow has no lifetime plan, so it costs you $144 every year.
+**If you want dictation that types into any app, works offline and costs one payment, get Off Grid AI Pro, because $39.99 once covers Mac, Windows and Linux on up to 5 devices.** If you only use one Apple silicon Mac and want the lowest paid price, VoiceInk is $25 once. If you want to pay nothing, Handy is free. Wispr Flow has no lifetime plan, so it costs you $144 every year.
 
-**[Get Pro for $59.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/voice-settings-light-1760.webp" alt="Voice settings in Off Grid AI Desktop on a Mac: Hold mode, the Option+Space shortcut, Paste at cursor switched on, and a list of local Whisper models to download." loading="lazy" />
@@ -13,14 +13,14 @@
 
 | | Price | Computers | Speech to text on your computer | Types into any app |
 |---|---|---|---|---|
-| [Off Grid AI Pro](https://getoffgridai.co/pro/) | $59.99 once, up to 5 devices | Mac (Apple silicon), Windows, Linux (x64) | Yes | Yes, pastes at your cursor |
+| [Off Grid AI Pro](https://getoffgridai.co/pro/) | $39.99 once, up to 5 devices | Mac (Apple silicon), Windows, Linux (x64) | Yes | Yes, pastes at your cursor |
 | Handy | Free, open source (MIT) | Mac, Windows, Linux | Yes | Yes, pastes into the app you're in |
 | VoiceInk | $25 once (1 Mac), $39 (2), $49 (3) | Apple silicon Mac, macOS 14.4+ | Yes | Yes |
 | MacWhisper Pro | €64 once per licence, free version too | Mac | Yes, or cloud providers you connect | Yes, system-wide dictation |
 | Superwhisper Pro lifetime | $249.99 once, as many devices as you like | Mac, Windows, Linux | Yes, or cloud models | Yes |
 | Wispr Flow Pro (the monthly baseline) | $15 a month, or $12 a month billed yearly | Mac, Windows | No, always cloud | Yes |
 
-*Sources: [Handy's site](https://handy.computer/) and [GitHub](https://github.com/cjpais/Handy) (v0.10.1, released 14 November 2026); [VoiceInk's site](https://tryvoiceink.com/); [MacWhisper's pricing](https://macwhisper.com/#pricing); [Superwhisper's plans](https://superwhisper.com/) and [Linux page](https://superwhisper.com/linux); Wispr Flow's [pricing](https://wisprflow.ai/pricing) and [privacy](https://wisprflow.ai/privacy) pages. Off Grid AI's $59.99 is a limited-time lifetime price, down from $119.*
+*Sources: [Handy's site](https://handy.computer/) and [GitHub](https://github.com/cjpais/Handy) (v0.10.1, released 14 November 2026); [VoiceInk's site](https://tryvoiceink.com/); [MacWhisper's pricing](https://macwhisper.com/#pricing); [Superwhisper's plans](https://superwhisper.com/) and [Linux page](https://superwhisper.com/linux); Wispr Flow's [pricing](https://wisprflow.ai/pricing) and [privacy](https://wisprflow.ai/privacy) pages. Off Grid AI's $39.99 is a limited-time lifetime price, down from $119.*
 
 ## What three years of dictation costs you
 
@@ -29,7 +29,7 @@
 | Handy | $0 |
 | VoiceInk Solo | $25 |
 | MacWhisper Pro | €64 |
-| [Off Grid AI Pro](https://getoffgridai.co/pro/) | $59.99 |
+| [Off Grid AI Pro](https://getoffgridai.co/pro/) | $39.99 |
 | Superwhisper Pro lifetime | $249.99 |
 | Wispr Flow Pro, billed yearly | $432 |
 | Wispr Flow Pro, monthly | $540 |
@@ -42,7 +42,7 @@ Wispr Flow is 36 months at $12 or $15. Every app above it in this table costs le
 
 **What else the same payment covers.** Meetings recorded without a bot, a local memory of your screens and documents, actions you approve, Vault and Sync. Turn on **Feed to memory** and the people, projects and to-dos you mention in a dictated note join what Off Grid AI knows about your work.
 
-**What you need.** Off Grid AI Desktop (OGAD) is free and open source. Dictation into other apps is Pro: $59.99 once for lifetime access, a limited-time price down from $119, or $7.99 a month. Macs need Apple silicon, and Linux needs x64 with Ubuntu 24.04 or newer. The speech model needs internet once to download.
+**What you need.** Off Grid AI Desktop (OGAD) is free and open source. Dictation into other apps is Pro: $39.99 once for lifetime access, a limited-time price down from $119, or $7.99 a month. Macs need Apple silicon, and Linux needs x64 with Ubuntu 24.04 or newer. The speech model needs internet once to download.
 
 **Best for.** Anyone who dictates on more than one computer, or on Windows or Linux, and wants one payment to cover it. Setup steps are in the guides for [Mac](https://getoffgridai.co/articles/how-to-dictate-into-any-mac-app-with-local-ai-in-2026-no-cloud-transcription/), [Windows](https://getoffgridai.co/articles/how-to-dictate-into-windows-apps-with-local-ai-in-2026/) and [Linux](https://getoffgridai.co/articles/how-to-dictate-into-linux-apps-with-local-ai-in-2026/).
 
@@ -96,10 +96,10 @@ Wispr Flow Pro is $15 a month, or $12 a month billed yearly, and its pricing pag
 Yes. Off Grid AI Pro, VoiceInk, MacWhisper Pro and Superwhisper's lifetime plan are all paid once, and Handy is free. All five can turn speech into text on your own computer. Wispr Flow has no lifetime option, and its privacy page says transcription always happens in the cloud.
 
 **Which dictation app has a lifetime licence for Windows and Linux?**
-Off Grid AI Pro, at $59.99 once for up to 5 devices across Mac, Windows and Linux. Superwhisper's Pro lifetime plan is $249.99 and also covers Windows and Linux. Handy is free on all three. VoiceInk and MacWhisper are Mac only.
+Off Grid AI Pro, at $39.99 once for up to 5 devices across Mac, Windows and Linux. Superwhisper's Pro lifetime plan is $249.99 and also covers Windows and Linux. Handy is free on all three. VoiceInk and MacWhisper are Mac only.
 
 **What is the cheapest one-time dictation app?**
-Handy costs nothing. The cheapest paid one is VoiceInk at $25 once for one Apple silicon Mac. If you need Windows or Linux too, Off Grid AI Pro is $59.99 once.
+Handy costs nothing. The cheapest paid one is VoiceInk at $25 once for one Apple silicon Mac. If you need Windows or Linux too, Off Grid AI Pro is $39.99 once.
 
 **Does Off Grid AI dictation work offline?**
 Yes. The speech model runs on your computer, so after it downloads once you can dictate with Wi-Fi off. Dictation into other apps is part of Pro, on Mac (Apple silicon), Windows and Linux (x64, Ubuntu 24.04 or newer).

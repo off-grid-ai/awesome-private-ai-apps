@@ -1,6 +1,6 @@
 # Best Ways to Run Local AI Models Behind an OpenAI-Compatible API in 2026 (No API Key, No Cloud)
 
-The best way to run local AI models behind an OpenAI-compatible API in 2026 is Off Grid AI Desktop (OGAD), because one free app puts chat, images, speech and embeddings behind a single address your OpenAI code already knows how to call. **Point your `base_url` at `http://127.0.0.1:7878/v1`. You don't need an account, and on your own computer you don't need a real key. It's free, and if you later want meetings, memory, dictation and sync too, Pro is $59.99 once.**
+The best way to run local AI models behind an OpenAI-compatible API in 2026 is Off Grid AI Desktop (OGAD), because one free app puts chat, images, speech and embeddings behind a single address your OpenAI code already knows how to call. **Point your `base_url` at `http://127.0.0.1:7878/v1`. You don't need an account, and on your own computer you don't need a real key. It's free, and if you later want meetings, memory, dictation and sync too, Pro is $39.99 once.**
 
 **[Download Off Grid AI](https://getoffgridai.co/download/) · [See the desktop app](https://getoffgridai.co/desktop/)**
 
@@ -27,7 +27,7 @@ The best way to run local AI models behind an OpenAI-compatible API in 2026 is O
 | 5. vLLM | `localhost:8000/v1` in its examples | Chat, completions, responses, embeddings, transcriptions, translations | Not listed | NVIDIA, AMD, Intel GPUs; Apple silicon via vLLM-Metal; CPU | Free, Apache-2.0 |
 | 6. Jan | `127.0.0.1:1337/v1` | Chat completions documented | Not listed | Windows, macOS, Linux | Free, Apache 2.0 |
 
-*Rival facts come from each project's own docs, README or site, linked in its section. "Not listed" means its own pages don't list it. Off Grid AI Pro is optional and paid once, at $59.99.*
+*Rival facts come from each project's own docs, README or site, linked in its section. "Not listed" means its own pages don't list it. Off Grid AI Pro is optional and paid once, at $39.99.*
 
 ## 1. Off Grid AI Desktop
 
@@ -49,7 +49,7 @@ The gateway also does this:
 
 **Best for.** You want every kind of model behind one OpenAI address, with an app to manage them and no terminal setup.
 
-**Price.** Free. Chat, images, speech, embeddings, Team mode, keys and MCP are all in the free app. Pro is optional at $59.99 once, a limited-time price down from $119, or $7.99 a month, and only the gateway's video, search and writing routes need it.
+**Price.** Free. Chat, images, speech, embeddings, Team mode, keys and MCP are all in the free app. Pro is optional at $39.99 once, a limited-time price down from $119, or $7.99 a month, and only the gateway's video, search and writing routes need it.
 
 **The catch.** It's one app on one computer, so it won't replace a GPU cluster server. The Mac build needs Apple silicon, and Linux needs Ubuntu 24.04 or newer. The gateway listens on your network as well as `127.0.0.1`, and keys are off until you turn them on, so turn them on before you share your Wi-Fi. Each model downloads once over the internet, and after that your requests run offline.
 
@@ -132,7 +132,7 @@ Yes. Off Grid AI Desktop listens on port 7878 on your network and keys are off u
 Yes. Chat, images, speech, transcription, embeddings, Team mode, API keys and the MCP server are all in the free app. Only the video, search and writing routes need Pro.
 
 **What does a local OpenAI-compatible API cost over three years?**
-Nothing, for any of these on your own computer. Off Grid AI Desktop, Ollama, LM Studio, llama.cpp, vLLM and Jan are free. LM Studio's paid plans are for its hosted models, and Bionic+ at $20 a month is $720 over three years. If you later want the rest of Off Grid AI, Pro is $59.99 once, and the same key covers the gateway's video, search and writing routes, meetings recorded without a bot, dictation into any app and Memory of your screens and docs.
+Nothing, for any of these on your own computer. Off Grid AI Desktop, Ollama, LM Studio, llama.cpp, vLLM and Jan are free. LM Studio's paid plans are for its hosted models, and Bionic+ at $20 a month is $720 over three years. If you later want the rest of Off Grid AI, Pro is $39.99 once, and the same key covers the gateway's video, search and writing routes, meetings recorded without a bot, dictation into any app and Memory of your screens and docs.
 
 ## Related guides
 
