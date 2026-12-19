@@ -1,8 +1,8 @@
 # How Much Do AI Subscriptions Cost in 2026? Yearly Totals for Popular AI Tools, and What Paying Once Saves
 
-Eleven popular AI subscriptions cost $1,234.70 a year together on their cheapest plans, and $1,589.40 if you pay month to month. Pay for just one tool per job, say Granola, Wispr Flow, Rize, Paste, 1Password and ChatGPT Plus, and it's still $749.75 every year. **Off Grid AI covers those six jobs with one payment. Private chat is free, and Pro adds the rest for $59.99 once, less than one year of ChatGPT Plus alone.**
+Eleven popular AI subscriptions cost $1,234.70 a year together on their cheapest plans, and $1,589.40 if you pay month to month. Pay for just one tool per job, say Granola, Wispr Flow, Rize, Paste, 1Password and ChatGPT Plus, and it's still $749.75 every year. **Off Grid AI covers those six jobs with one payment. Private chat is free, and Pro adds the rest for $39.99 once, less than one year of ChatGPT Plus alone.**
 
-**[Get Pro for $59.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/meetings-summary-light-1760.webp" alt="A recorded Zoom meeting in Off Grid AI Desktop: the on-device summary, frames of what was on screen and the decisions made during the call." loading="lazy" />
@@ -27,9 +27,9 @@ Prices are for one person, in US dollars, before tax. "Yearly cost" uses the che
 | [1Password Individual](https://1password.com/pricing/password-manager) | Passwords | Billed yearly only | $47.88 ($35.88 first year for new customers) | Pro, computer and phone |
 | [Paste Personal](https://pasteapp.io/pricing) | Clipboard history | $3.99 | $29.99 | Pro |
 | [Rewind / Limitless](https://www.limitless.ai/) | Screen memory | No longer sold | Not counted | Pro (Memory) |
-| **All 11 priced tools** | | **$1,589.40 a year** | **$1,234.70** | **$59.99 once** |
+| **All 11 priced tools** | | **$1,589.40 a year** | **$1,234.70** | **$39.99 once** |
 
-*ChatGPT, Granola, Otter, Fireflies, Wispr Flow, Superwhisper and Raycast also have free plans with limits. Otter showed a 50% first-time offer on Pro that day; we used its listed price. Superwhisper also sells Pro for $249.99 lifetime, and Paste lists a lifetime plan without a price on its page. Off Grid AI's $59.99 is a limited-time lifetime price, down from $119.*
+*ChatGPT, Granola, Otter, Fireflies, Wispr Flow, Superwhisper and Raycast also have free plans with limits. Otter showed a 50% first-time offer on Pro that day; we used its listed price. Superwhisper also sells Pro for $249.99 lifetime, and Paste lists a lifetime plan without a price on its page. Off Grid AI's $39.99 is a limited-time lifetime price, down from $119.*
 
 **Rewind is gone.** Meta bought Limitless, the company that made Rewind. Limitless says it no longer sells to new customers and is sunsetting non-Pendant features like Rewind, and the rewind.ai address now sells token packs for a different product. That's why it has no price in the table.
 
@@ -47,7 +47,7 @@ You only need one notetaker. Here's what one tool per job costs, on the cheapest
 | Clipboard | Paste | $29.99 | Paste | $29.99 |
 | **Total** | | **$749.75** | | **$586.82** |
 
-Over three years the popular stack is $2,249.25 and the cheapest one is $1,760.46, if no price goes up. Off Grid AI Pro is $59.99 once, and one key covers up to 5 of your devices. If you'd rather spread it out, it's $7.99 a month.
+Over three years the popular stack is $2,249.25 and the cheapest one is $1,760.46, if no price goes up. Off Grid AI Pro is $39.99 once, and one key covers up to 5 of your devices. If you'd rather spread it out, it's $7.99 a month.
 
 ## Why one app can charge once
 
@@ -83,10 +83,10 @@ Eleven popular ones, from ChatGPT Plus to Granola and Wispr Flow, cost $1,234.70
 $240. OpenAI's help page lists Plus at $20 a month, billed monthly, and says there is no annual plan or way to pay months in advance, so there is no yearly discount.
 
 **What is the cheapest paid AI meeting notetaker per year?**
-Of the three we checked, Otter Pro, at $8.33 a month billed yearly, or $99.96. Fireflies Pro is $120 a year and Granola Business is $168. Off Grid AI records and summarises meetings on your computer with Pro, for $59.99 once.
+Of the three we checked, Otter Pro, at $8.33 a month billed yearly, or $99.96. Fireflies Pro is $120 a year and Granola Business is $168. Off Grid AI records and summarises meetings on your computer with Pro, for $39.99 once.
 
 **Is there a pay-once alternative to AI subscriptions?**
-Yes. Off Grid AI Pro is $59.99 once, a limited-time price down from $119, for up to 5 devices, or $7.99 a month. It covers meetings, dictation, time tracking, clipboard and a password vault, and private chat is free. It can charge once because the models run on your own computer and phone.
+Yes. Off Grid AI Pro is $39.99 once, a limited-time price down from $119, for up to 5 devices, or $7.99 a month. It covers meetings, dictation, time tracking, clipboard and a password vault, and private chat is free. It can charge once because the models run on your own computer and phone.
 
 **Is Rewind AI still available?**
 No. Meta bought Limitless, the company behind Rewind. Limitless says it is sunsetting Rewind and no longer sells to new customers. Off Grid AI Memory keeps a searchable history of your screens and meetings on your own computer.

@@ -4,7 +4,7 @@
 
 Obsidian keeps your notes as Markdown files, and that's worth keeping. The apps below do the same, so you're never locked in. What changes is what sits around the files: AI that checks and rewrites on your machine, history you can restore, and whether your vault opens without an import.
 
-**[Get Pro for $59.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/articles/scribe-notes/notes-split-1600.webp" alt="Notes in Off Grid AI on a Mac in Split view: Markdown on the left, the rendered page on the right, with the file tree beside it." loading="lazy" />
@@ -15,7 +15,7 @@ Obsidian keeps your notes as Markdown files, and that's worth keeping. The apps 
 
 | | Price | Platforms | Notes stored as | Opens an Obsidian vault | AI |
 |---|---|---|---|---|---|
-| [Off Grid AI Pro](https://getoffgridai.co/pro/) (Notes) | $59.99 once, up to 5 devices | Mac (Apple silicon), Windows, Linux, iPhone, Android | Plain Markdown files | Yes, as it is | On your computer |
+| [Off Grid AI Pro](https://getoffgridai.co/pro/) (Notes) | $39.99 once, up to 5 devices | Mac (Apple silicon), Windows, Linux, iPhone, Android | Plain Markdown files | Yes, as it is | On your computer |
 | Logseq | Free, open source (AGPL-3.0) | Desktop and mobile | Markdown files, with a database version in beta | Not listed | Not listed |
 | Zettlr | Free, open source (GPL-3.0) | Windows, Mac, Linux | Files on your computer | Opens any folder of Markdown | Not listed; LanguageTool for grammar |
 | Joplin | App open source; Joplin Cloud from €2.40 a month billed yearly | Windows, Mac, Linux, Android, iOS | Notes in Markdown or rich text, end-to-end encrypted sync | Not listed | Joplin Cloud AI (beta), hosted by Joplin Cloud |
@@ -31,7 +31,7 @@ Write in **Page**, **Markdown** or **Split** view. Type `[[` to link a note, `[[
 
 **What it adds.** **History** keeps earlier versions of every file it writes, by day, with **Changes since**, **Restore** and **Copy**. Scribe checks spelling and grammar as you type, on your computer, and improves a paragraph when you pause or press **Option+Enter**. Hold **Option+Space** (Alt+Space on Windows and Linux) to dictate, and your words land as Markdown. Chat in Off Grid AI can answer from your notes. None of it leaves your computer.
 
-**What you need.** OGAD 0.0.57 or later and Off Grid AI Pro: $59.99 once, a limited-time price down from $119, or $7.99 a month. The same payment covers meeting notes without a bot, dictation into any app, screen memory and Scribe. Setup guides for [Mac](https://getoffgridai.co/articles/how-to-keep-private-markdown-notes-with-backlinks-and-a-graph-on-your-mac-in-2026-opens-your-obsidian-vault/), [Windows](https://getoffgridai.co/articles/how-to-keep-private-markdown-notes-with-backlinks-and-a-graph-on-windows-in-2026-opens-your-obsidian-vault/) and [Linux](https://getoffgridai.co/articles/how-to-keep-private-markdown-notes-with-backlinks-and-a-graph-on-linux-in-2026-opens-your-obsidian-vault/).
+**What you need.** OGAD 0.0.57 or later and Off Grid AI Pro: $39.99 once, a limited-time price down from $119, or $7.99 a month. The same payment covers meeting notes without a bot, dictation into any app, screen memory and Scribe. Setup guides for [Mac](https://getoffgridai.co/articles/how-to-keep-private-markdown-notes-with-backlinks-and-a-graph-on-your-mac-in-2026-opens-your-obsidian-vault/), [Windows](https://getoffgridai.co/articles/how-to-keep-private-markdown-notes-with-backlinks-and-a-graph-on-windows-in-2026-opens-your-obsidian-vault/) and [Linux](https://getoffgridai.co/articles/how-to-keep-private-markdown-notes-with-backlinks-and-a-graph-on-linux-in-2026-opens-your-obsidian-vault/).
 
 **On your phone.** Notes on [iPhone](https://getoffgridai.co/articles/how-to-keep-private-notes-on-your-iphone-that-sync-with-your-computer-in-2026-plain-markdown-no-cloud/) and [Android](https://getoffgridai.co/articles/how-to-keep-private-notes-on-your-android-phone-that-sync-with-your-computer-in-2026-plain-markdown-no-cloud/) writes the same Markdown files and syncs them with your computer, device to device over your own network, with no notes server in between.
 
