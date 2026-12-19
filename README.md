@@ -406,18 +406,18 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Country | ChatGPT Go | Google AI Plus | Off Grid AI |
 |---|---|---|---|
-| India | ₹399 a month | ₹399 a month | Free. Pro $25 once |
-| Pakistan | PKR 1,400 a month | PKR 1,400 a month | Free. Pro $25 once |
-| Bangladesh | ChatGPT Plus, $20 a month | Not listed | Free. Pro $25 once |
-| Philippines | ₱300 a month | ₱285 a month | Free. Pro $25 once |
-| Nigeria | NGN 6,900 a month | NGN 7,700 a month | Free. Pro $25 once |
-| Indonesia | Rp75.000 a month | Rp75.000 a month | Free. Pro $25 once |
-| Brazil | R$39,90 a month | R$24,99 a month | Free. Pro $25 once |
-| Mexico | MX$129 a month | MX$99 a month | Free. Pro $25 once |
-| Colombia | COP 24.900 a month | COP 19.900 a month | Free. Pro $25 once |
-| Vietnam | 132.000₫ a month | 132.000₫ a month | Free. Pro $25 once |
-| Thailand | 259 baht a month | 189 baht a month | Free. Pro $25 once |
-| Egypt | EGP 249.99 a month | EGP 249.99 a month | Free. Pro $25 once |
+| India | ₹399 a month | ₹399 a month | Free. Pro $20 once |
+| Pakistan | PKR 1,400 a month | PKR 1,400 a month | Free. Pro $20 once |
+| Bangladesh | ChatGPT Plus, $20 a month | Not listed | Free. Pro $20 once |
+| Philippines | ₱300 a month | ₱285 a month | Free. Pro $20 once |
+| Nigeria | NGN 6,900 a month | NGN 7,700 a month | Free. Pro $20 once |
+| Indonesia | Rp75.000 a month | Rp75.000 a month | Free. Pro $20 once |
+| Brazil | R$39,90 a month | R$24,99 a month | Free. Pro $20 once |
+| Mexico | MX$129 a month | MX$99 a month | Free. Pro $20 once |
+| Colombia | COP 24.900 a month | COP 19.900 a month | Free. Pro $20 once |
+| Vietnam | 132.000₫ a month | 132.000₫ a month | Free. Pro $20 once |
+| Thailand | 259 baht a month | 189 baht a month | Free. Pro $20 once |
+| Egypt | EGP 249.99 a month | EGP 249.99 a month | Free. Pro $20 once |
 
 [Full list with guides in each language](lists/best-chatgpt-alternatives-by-country-in-2026-free-offline-ai-and-pro-for-20-once.md)
 
