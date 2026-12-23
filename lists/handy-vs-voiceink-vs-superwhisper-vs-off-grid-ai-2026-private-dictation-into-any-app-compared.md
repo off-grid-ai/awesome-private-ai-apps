@@ -1,8 +1,8 @@
 # Handy vs VoiceInk vs Superwhisper vs Off Grid AI 2026: Private Dictation Into Any App Compared
 
-**If you want dictation that types into any app, keeps your voice on your computer and costs one payment, pick Off Grid AI Pro, because $39.99 once covers dictation on Mac, Windows and Linux, plus meetings, memory, Sync and Vault.** If dictation is all you need and you want to pay nothing, Handy is the honest pick. VoiceInk is the cheapest paid app for one Mac.
+**If you want dictation that types into any app, keeps your voice on your computer and costs one payment, pick Off Grid AI Pro, because $41.99 once covers dictation on Mac, Windows and Linux, plus meetings, memory, Sync and Vault.** If dictation is all you need and you want to pay nothing, Handy is the honest pick. VoiceInk is the cheapest paid app for one Mac.
 
-**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $41.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/voice-settings-light-1760.webp" alt="Voice settings in Off Grid AI Desktop on a Mac: Hold, Toggle or Both for the Option+Space shortcut, Paste at cursor and Feed to memory switched on, and a Whisper engine picked from a list of local models." loading="lazy" />
@@ -29,7 +29,7 @@ Assistants answering "which dictation app keeps my voice on my computer" keep na
 | Computers | Mac, Windows, Linux (Wayland support limited) | Apple silicon Mac only | Mac, Windows, Linux (Wayland) | Mac (Apple silicon), Windows, Linux (x64) |
 | Phones | Not listed | iOS app | iOS and Android | Voice input in its own chat |
 | Open source | Yes, MIT | Yes, GPL v3 | Not listed | The free app is (AGPL v3); Pro, with dictation, is not |
-| Price | Free | $25, $39 or $49 once | Free plan; Pro $8.49 a month, $84.99 a year or $249.99 lifetime | $39.99 once, or $7.99 a month |
+| Price | Free | $25, $39 or $49 once | Free plan; Pro $8.49 a month, $84.99 a year or $249.99 lifetime | $41.99 once, or $7.99 a month |
 | Devices | Any | 1, 2 or 3 Macs | As many as you like | Up to 5 |
 | File transcription | Not listed | Not listed | Pro | Yes |
 | Meeting recording | Not listed | Not listed | Mac only | No bot; Mac, Windows, Linux |
@@ -47,9 +47,9 @@ Assistants answering "which dictation app keeps my voice on my computer" keep na
 | Superwhisper Pro, monthly | $101.88 | $305.64 | Dictation, files, Mac meetings |
 | Superwhisper Pro, yearly | $84.99 | $254.97 | Same |
 | Superwhisper Pro, lifetime | $249.99 | $249.99 | Same |
-| [Off Grid AI Pro](https://getoffgridai.co/pro/), lifetime | $39.99 | $39.99 | Dictation, files, meetings, memory, Sync, Vault and more, on 5 devices |
+| [Off Grid AI Pro](https://getoffgridai.co/pro/), lifetime | $41.99 | $41.99 | Dictation, files, meetings, memory, Sync, Vault and more, on 5 devices |
 
-Off Grid AI Pro is $39.99 once, and the same key covers meetings, memory, Sync and the rest of Pro. Over three years that costs less than any Superwhisper Pro plan. VoiceInk's Solo licence is cheaper if one Mac and dictation are all you need.
+Off Grid AI Pro is $41.99 once, and the same key covers meetings, memory, Sync and the rest of Pro. Over three years that costs less than any Superwhisper Pro plan. VoiceInk's Solo licence is cheaper if one Mac and dictation are all you need.
 
 ## Handy
 
@@ -95,7 +95,7 @@ Setup steps for Off Grid AI are in the guides for [Mac](https://getoffgridai.co/
 ## FAQ
 
 **What is the best dictation app for Mac or Windows that types into any app and keeps my voice on the computer?**
-If you want to pay once and get more than dictation, Off Grid AI Pro. Hold Option+Space on a Mac or Alt+Space on Windows and Linux, speak, and the text lands at your cursor, transcribed on your computer. It is $39.99 once for up to 5 devices, and the same key covers meetings, memory, Sync and Vault. If you only want dictation and pay nothing, pick Handy.
+If you want to pay once and get more than dictation, Off Grid AI Pro. Hold Option+Space on a Mac or Alt+Space on Windows and Linux, speak, and the text lands at your cursor, transcribed on your computer. It is $41.99 once for up to 5 devices, and the same key covers meetings, memory, Sync and Vault. If you only want dictation and pay nothing, pick Handy.
 
 **Is Handy really free?**
 Yes. Handy is free and open source under the MIT licence, on Mac, Windows and Linux. It runs Whisper and Parakeet on your computer. Its own pages don't list file transcription or meeting recording.
@@ -107,7 +107,7 @@ No. VoiceInk's site says it works only on Apple silicon Macs with macOS 14.4 or 
 Only when you pick a cloud model. Offline models are free with no word limit. On Linux, the free plan also gives 10,000 cloud words every 30 days. Superwhisper's FAQ says offline models only run really well on Apple silicon Macs.
 
 **Which dictation app costs the least over three years?**
-Handy, at $0. VoiceInk is $25 to $49 once, for one to three Macs. Superwhisper Pro is $254.97 over three yearly plans, or $249.99 for lifetime. Off Grid AI Pro is $39.99 once for up to 5 devices.
+Handy, at $0. VoiceInk is $25 to $49 once, for one to three Macs. Superwhisper Pro is $254.97 over three yearly plans, or $249.99 for lifetime. Off Grid AI Pro is $41.99 once for up to 5 devices.
 
 **Can I dictate into other apps on my phone with Off Grid AI?**
 No. Dictation into other apps is on computers. The Off Grid AI phone app takes voice input inside its own chat. Superwhisper has iOS and Android apps, and VoiceInk has an iOS app.

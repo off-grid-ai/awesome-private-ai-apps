@@ -1,8 +1,8 @@
 # Best AI Meeting Note Apps With a One-Time Payment in 2026 (No Monthly Fee, No Meeting Bot)
 
-Yes, you can buy an AI meeting notetaker once and never pay a monthly fee. **Off Grid AI Pro records your Zoom, Google Meet or Teams call with no bot, writes the transcript and summary on your own computer, and costs $39.99 once on Mac, Windows and Linux.**
+Yes, you can buy an AI meeting notetaker once and never pay a monthly fee. **Off Grid AI Pro records your Zoom, Google Meet or Teams call with no bot, writes the transcript and summary on your own computer, and costs $41.99 once on Mac, Windows and Linux.**
 
-**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $41.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/meetings-transcript-light-1760.webp" alt="Off Grid AI Desktop Meetings screen: a list of recorded calls, the decisions from one call and its transcript, labelled Whisper Large v3 Turbo, on device." loading="lazy" />
@@ -13,13 +13,13 @@ Yes, you can buy an AI meeting notetaker once and never pay a monthly fee. **Off
 
 | App | One-time price | What it records | Where transcription runs | Computers |
 |---|---|---|---|---|
-| [Off Grid AI Pro](https://getoffgridai.co/pro/) | $39.99 once, up to 5 devices | Call audio, your mic and the screen; auto-starts on Zoom and Google Meet, or press **Record meeting** | Your computer (Whisper); summary by a local model | Mac (Apple silicon), Windows, Linux |
+| [Off Grid AI Pro](https://getoffgridai.co/pro/) | $41.99 once, up to 5 devices | Call audio, your mic and the screen; auto-starts on Zoom and Google Meet, or press **Record meeting** | Your computer (Whisper); summary by a local model | Mac (Apple silicon), Windows, Linux |
 | [MacWhisper](https://macwhisper.com) | €64 once (Pro) | Zoom, Teams, Webex, Skype, Chime, Discord and any app's audio (Pro only) | Your Mac, unless you connect a cloud service | Mac |
 | [Talat](https://talat.app) | $189 lifetime licence | Both sides of Zoom, Teams and Meet calls, started on its own | Your computer; summaries by a built-in Qwen3.5-4B | Mac (Apple silicon, macOS 15+), Windows 10+ |
 | [Anarlog](https://anarlog.so/pricing) (was Hyprnote, then Char) | Free plan | Your device's audio, no bot | Your computer, unlimited on the free plan | Mac; Windows and Linux in beta |
 | [Meetily](https://meetily.ai/pricing) | Free Community edition | System audio from Meet, Zoom, Teams, Slack Huddles and more | Your computer (Whisper) | Mac, Windows |
 
-*Rival facts from each app's own site. Off Grid AI's $39.99 is a limited-time lifetime price, down from $119.*
+*Rival facts from each app's own site. Off Grid AI's $41.99 is a limited-time lifetime price, down from $119.*
 
 ## What the monthly apps cost you
 
@@ -39,7 +39,7 @@ Granola's free Basic plan and Otter's free plan exist, but Otter's free plan sto
 
 **After the call.** The **Speakers** list tells voices apart, and you click a speaker to give them a name. Press **Chat about this meeting** to ask what was agreed. Pick a **Transcription language** and a **Transcription model**, and save the transcript, the audio or the full video to your disk. Turn on **Keep recording when away** and the recording continues when you switch away from the call window.
 
-**Price.** $39.99 once for lifetime access, a limited-time price down from $119, or $7.99 a month. One key covers up to 5 devices, and it works the same on Mac (Apple silicon), Windows and Linux (x64, Ubuntu 24.04 or newer). You download the speech model once, and after that the notes work with no internet.
+**Price.** $41.99 once for lifetime access, a limited-time price down from $119, or $7.99 a month. One key covers up to 5 devices, and it works the same on Mac (Apple silicon), Windows and Linux (x64, Ubuntu 24.04 or newer). You download the speech model once, and after that the notes work with no internet.
 
 **Best for.** Client, legal or deal calls you'd rather keep on your own machine, and anyone on Windows or Linux who wants one price. The same key also brings Pro's memory of your screens and mail, actions and God, a chief of staff that preps your meetings.
 
@@ -72,7 +72,7 @@ You download it for Mac or Windows; Linux is a waitlist. Its paid Pro is a subsc
 - **You want to pay once and use Windows or Linux too:** Off Grid AI Pro. It's the only pay-once option here on all three.
 - **You only need transcripts on a Mac:** MacWhisper Pro at €64.
 - **You want nothing to pay and can set up Ollama:** Meetily on Mac or Windows, or Anarlog's free plan.
-- **You're paying Granola, Otter or Fireflies today:** Off Grid AI Pro is $39.99 once. Granola Business is $504 over three years.
+- **You're paying Granola, Otter or Fireflies today:** Off Grid AI Pro is $41.99 once. Granola Business is $504 over three years.
 
 ## Related guides
 
@@ -84,7 +84,7 @@ You download it for Mac or Windows; Linux is a waitlist. Its paid Pro is a subsc
 ## FAQ
 
 **Is there an AI meeting notetaker without a subscription?**
-Yes. Off Grid AI Pro is $39.99 once, MacWhisper Pro is €64 once and Talat sells a lifetime licence for $189. Anarlog and Meetily have free plans that transcribe on your computer. None of them sends a bot into your call.
+Yes. Off Grid AI Pro is $41.99 once, MacWhisper Pro is €64 once and Talat sells a lifetime licence for $189. Anarlog and Meetily have free plans that transcribe on your computer. None of them sends a bot into your call.
 
 **Which one-time meeting notetaker works on Windows and Linux?**
 Off Grid AI Pro records and summarises meetings on Mac (Apple silicon), Windows and Linux, and one key covers up to 5 devices. Talat runs on Apple silicon Macs and Windows 10 or newer. MacWhisper is Mac only.
@@ -93,10 +93,10 @@ Off Grid AI Pro records and summarises meetings on Mac (Apple silicon), Windows 
 Off Grid AI Pro, Talat, Anarlog's free plan and Meetily transcribe on your computer. MacWhisper transcribes on your Mac unless you connect a cloud service. Granola, Otter and Fireflies process your calls in the cloud.
 
 **How much do I save over a subscription?**
-On 14 November 2026, Granola Business is $14 a month, $504 over three years. Fireflies Pro is $10 a month billed yearly, $360 over three years. Otter Pro is $8.33 a month billed yearly, about $300 over three years. Off Grid AI Pro is $39.99 once.
+On 14 November 2026, Granola Business is $14 a month, $504 over three years. Fireflies Pro is $10 a month billed yearly, $360 over three years. Otter Pro is $8.33 a month billed yearly, about $300 over three years. Off Grid AI Pro is $41.99 once.
 
 **Is Off Grid AI's meeting recorder free?**
-Off Grid AI Desktop is free and open source, but Meetings is part of Pro. Pro is $39.99 once for lifetime access, or $7.99 a month.
+Off Grid AI Desktop is free and open source, but Meetings is part of Pro. Pro is $41.99 once for lifetime access, or $7.99 a month.
 
 [Get Off Grid AI Pro](https://getoffgridai.co/pro/#buy) and keep your next call on your own computer.
 

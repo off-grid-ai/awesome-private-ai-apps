@@ -1,10 +1,10 @@
 # Best Private AI Apps for Windows and Linux With No Subscription in 2026 (Pay Once or Free, Runs on Your PC)
 
-The best private AI app for Windows and Linux with no subscription is Off Grid AI. **The desktop app is free and runs chat, images, voice and document answers on your own PC. Pro adds meeting notes, dictation, screen memory, time tracking and Computer Use, on both Windows and Linux, for $39.99 once.**
+The best private AI app for Windows and Linux with no subscription is Off Grid AI. **The desktop app is free and runs chat, images, voice and document answers on your own PC. Pro adds meeting notes, dictation, screen memory, time tracking and Computer Use, on both Windows and Linux, for $41.99 once.**
 
 You pay that once and it covers up to 5 devices. Nothing goes to a cloud model unless you add one.
 
-**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $41.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 ## Why this list is different
 
@@ -16,7 +16,7 @@ Off Grid AI Desktop (OGAD) 0.0.56 is the stable build today. It bundles Pro into
 
 | App | Jobs it covers | Windows | Linux | Price |
 |---|---|---|---|---|
-| **[Off Grid AI](https://getoffgridai.co/)** | Chat, images, voice, documents free. Pro: meeting notes, dictation, screen memory, time tracking, computer use | Yes, x64 | Yes, x64 AppImage and .deb, Ubuntu 24.04+ | Free. Pro $39.99 once (limited time, regular $119), 5 devices |
+| **[Off Grid AI](https://getoffgridai.co/)** | Chat, images, voice, documents free. Pro: meeting notes, dictation, screen memory, time tracking, computer use | Yes, x64 | Yes, x64 AppImage and .deb, Ubuntu 24.04+ | Free. Pro $41.99 once (limited time, regular $119), 5 devices |
 | [LM Studio](https://lmstudio.ai/pricing) | Chat; Bionic agent | [x64 and ARM](https://lmstudio.ai/docs/app/system-requirements) | [x64 and ARM64 AppImage, Ubuntu 20.04+](https://lmstudio.ai/docs/app/system-requirements) | Free plan with local models; Bionic+ $20 a month |
 | [Jan](https://github.com/janhq/jan) | Chat | [x64 and ARM64](https://www.jan.ai/download) | [Flatpak, AppImage, .deb](https://www.jan.ai/download) | Free, open source (Apache 2.0) |
 | [Ollama](https://ollama.com/download) | Local model runtime and API | Yes, installer | Yes, install script | [Local use free and unlimited](https://ollama.com/pricing); cloud Pro $20 a month |
@@ -63,7 +63,7 @@ Off Grid AI Pro acts on websites and desktop apps with **Web Use** and **Compute
 
 ## What a year costs
 
-- **Off Grid AI Pro:** $39.99 once for up to 5 devices, a limited-time price down from $119. Meetings, dictation, screen memory, time tracking, Computer Use, Clipboard, Vault and Sync are all in it.
+- **Off Grid AI Pro:** $41.99 once for up to 5 devices, a limited-time price down from $119. Meetings, dictation, screen memory, time tracking, Computer Use, Clipboard, Vault and Sync are all in it.
 - **Screenpipe Basic:** $250 a year, per its [pricing page](https://screenpipe.com/pricing).
 - **Msty Studio Aurum:** $149 a user a year, or $349 per user once, per its [pricing page](https://msty.ai/pricing).
 - **LM Studio Bionic+:** $20 a month, per its [pricing page](https://lmstudio.ai/pricing).
@@ -80,13 +80,13 @@ If chat is all you need, stay free. Jan, LM Studio's free plan, Ollama, GPT4All 
 ## FAQ
 
 **What is the best private AI app for Windows and Linux with no subscription?**
-Off Grid AI. The desktop app is free and runs chat, images, voice and document answers on your own PC. Off Grid AI Pro adds meeting notes, dictation, screen memory, time tracking and Computer Use on Windows and Linux for $39.99 once, on up to 5 devices.
+Off Grid AI. The desktop app is free and runs chat, images, voice and document answers on your own PC. Off Grid AI Pro adds meeting notes, dictation, screen memory, time tracking and Computer Use on Windows and Linux for $41.99 once, on up to 5 devices.
 
 **Is there a free, private ChatGPT alternative for Linux?**
 Yes. Off Grid AI, Jan, LM Studio, GPT4All, Msty Studio Free and Ollama all run open models on a Linux PC at no cost. Off Grid AI's Linux build needs x64 and Ubuntu 24.04 or newer.
 
 **Can I get private meeting notes on Windows or Linux without a monthly fee?**
-Yes. Off Grid AI Pro records Zoom, Meet and Teams calls with system audio and your mic, then transcribes them on your PC with whisper.cpp. It is a one-time $39.99 with no meeting bot. Screenpipe also captures meetings, but its full history is $21 a month.
+Yes. Off Grid AI Pro records Zoom, Meet and Teams calls with system audio and your mic, then transcribes them on your PC with whisper.cpp. It is a one-time $41.99 with no meeting bot. Screenpipe also captures meetings, but its full history is $21 a month.
 
 **Do Off Grid AI Pro features work on Linux?**
 Yes. The stable OGAD 0.0.56 build bundles Pro on Windows and Linux, unlocked by your licence key. Meetings, Replay, Reflect, Voice, Clipboard, Vault, Day and Computer Use are all listed for Linux in that build.

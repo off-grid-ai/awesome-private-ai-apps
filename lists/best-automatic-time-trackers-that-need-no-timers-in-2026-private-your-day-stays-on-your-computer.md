@@ -2,7 +2,7 @@
 
 **You want to see where your day went without ever starting a timer, and you don't want a company holding a log of your screen. Off Grid AI Desktop (OGAD) Pro is the best pick for that in 2026, because it saves moments from your screen on your disk and a local model turns them into time by project, app and person. You pay for Pro once, and the same key also covers meetings, memory, dictation and sync.**
 
-**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $41.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/reflect-week-light-1760.webp" alt="Off Grid AI Reflect week view: time split by project, app and person across several days, worked out on the computer." loading="lazy" />
@@ -20,7 +20,7 @@
 
 | | Timers needed | Activity stored | AI on your activity | Computers | Price |
 |---|---|---|---|---|---|
-| 1. [Off Grid AI](https://getoffgridai.co/) | No | Your disk | Local model | Mac (Apple silicon), Windows, Linux | Free app; Reflect needs Pro, $39.99 paid once, or $7.99 a month |
+| 1. [Off Grid AI](https://getoffgridai.co/) | No | Your disk | Local model | Mac (Apple silicon), Windows, Linux | Free app; Reflect needs Pro, $41.99 paid once, or $7.99 a month |
 | 2. ActivityWatch | No | Your device | Not listed | Windows, macOS, Linux, Android | Free, open source |
 | 3. Memtime | No | Your device | Not listed | Windows, Mac, Linux | From $14 a user a month, billed yearly |
 | 4. Timing | No | Your Mac, unless you use Sync | Google Vertex AI, EU (Expert and up) | macOS only | Expert $11 a month, billed yearly |
@@ -38,7 +38,7 @@ Capture stays off until you turn it on, and you can pause it, exclude apps or de
 
 **Best for.** Seeing your own time by person and project, privately, on Mac, Windows or Linux. The same moments feed Memory, so you can also ask about your past work.
 
-**Price.** OGAD is free. Pro is $39.99 once, a limited-time price down from $119, or $7.99 a month, and covers up to 5 devices.
+**Price.** OGAD is free. Pro is $41.99 once, a limited-time price down from $119, or $7.99 a month, and covers up to 5 devices.
 
 **The catch.** There are no timesheets, billing or distraction blocking. You need a computer that can run a small local model. The Mac build needs Apple silicon, and the Linux build needs x64 with Ubuntu 24.04 or newer. For a closer look against three rivals, see [Rize vs RescueTime vs Timing vs Off Grid AI](https://getoffgridai.co/articles/rize-vs-rescuetime-vs-timing-vs-off-grid-ai-2026-automatic-time-trackers-compared/).
 
@@ -131,7 +131,7 @@ Off Grid AI, ActivityWatch and Memtime. Rize lists Linux as coming soon, Timing 
 Memtime, Timing or Timely, because they turn tracked time into time entries and sync with project and billing tools. Off Grid AI shows you where your time went, but it doesn't make timesheets.
 
 **What does an automatic time tracker cost over three years?**
-Memtime Basic at $14 a user a month billed yearly is $504 over three years. Timing Expert at $11 a month billed yearly is $396, Rize Basic at $9.99 a month billed yearly is $359.64, Timely Starter at $9 a user a month billed yearly is $324, and RescueTime Solo at $84 a year is $252. ActivityWatch is free. Off Grid AI Pro is $39.99 once, and the same key covers Memory of your screens and docs, meetings recorded without a bot, dictation into any app, and Web Use and Computer Use.
+Memtime Basic at $14 a user a month billed yearly is $504 over three years. Timing Expert at $11 a month billed yearly is $396, Rize Basic at $9.99 a month billed yearly is $359.64, Timely Starter at $9 a user a month billed yearly is $324, and RescueTime Solo at $84 a year is $252. ActivityWatch is free. Off Grid AI Pro is $41.99 once, and the same key covers Memory of your screens and docs, meetings recorded without a bot, dictation into any app, and Web Use and Computer Use.
 
 ## Related guides
 
