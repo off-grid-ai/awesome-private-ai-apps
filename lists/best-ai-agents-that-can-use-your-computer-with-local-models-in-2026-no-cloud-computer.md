@@ -2,7 +2,7 @@
 
 The best AI agent that can use your computer with local models in 2026 is Off Grid AI, because it clicks and types in your own apps and browser on a model running on your machine, with no cloud computer in between. **Off Grid AI Desktop (OGAD) Pro does this on Mac, Windows and Linux, and it waits for your yes before each task starts. You pay for Pro once, and the same key also covers meetings, memory, dictation and sync.**
 
-**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $41.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/models-computer-use-light-1760.webp" alt="The Tasks tab in OGAD Models: grounding specialists such as UI-Mate, Holo3.1 and UI-TARS-1.5-7B, and decision models including Decider 2B and Kev 4B, ready to download." loading="lazy" />
@@ -20,7 +20,7 @@ The best AI agent that can use your computer with local models in 2026 is Off Gr
 
 | | Runs on | Local models | Setup | Where it works | Asks before acting | Price |
 |---|---|---|---|---|---|---|
-| 1. [Off Grid AI](https://getoffgridai.co/) | Mac (Apple silicon), Windows, Linux | Built in | Download the app | Your desktop apps and browser | Yes, each task | Free app; Pro $39.99, paid once, or $7.99 a month |
+| 1. [Off Grid AI](https://getoffgridai.co/) | Mac (Apple silicon), Windows, Linux | Built in | Download the app | Your desktop apps and browser | Yes, each task | Free app; Pro $41.99, paid once, or $7.99 a month |
 | 2. Browser Use | Not listed | Ollama or any OpenAI-compatible server | Python 3.11+ and code | Browser only | Not listed | Free library; cloud browsers $0.06 an hour |
 | 3. Agent Zero | Anywhere Docker runs | Ollama and LM Studio listed | A0 Launcher and Docker | Its own Linux workspace | Its safety notes say review | Free |
 | 4. UI-TARS Desktop | macOS, Windows | Guide uses a hosted endpoint | Download, then set a model URL and key | Desktop and browser | Not listed | Free; repository archived |
@@ -39,7 +39,7 @@ The best AI agent that can use your computer with local models in 2026 is Off Gr
 
 **Best for.** You want an agent in your real apps and browser, on your own models, without touching Docker or Python.
 
-**Price.** The app is free. Computer Use and Web Use need Pro: $39.99 once (limited time, regular $119) or $7.99 a month, for up to 5 devices.
+**Price.** The app is free. Computer Use and Web Use need Pro: $41.99 once (limited time, regular $119) or $7.99 a month, for up to 5 devices.
 
 **The catch.** You need Pro, and your computer has to stay on while it works. Models download once over the internet, and the sites and apps the agent uses still need their normal connection.
 
@@ -117,10 +117,10 @@ Not for Off Grid AI, UI-TARS Desktop or Observer AI, because they're desktop app
 The model can. In Off Grid AI, models download once and then the thinking happens on your computer. The websites and apps the agent uses still need their normal connection.
 
 **What does Off Grid AI Pro cost?**
-The app is free. Computer Use and Web Use need Pro, which is $39.99 once, a limited-time price down from $119, or $7.99 a month. One key covers up to 5 devices.
+The app is free. Computer Use and Web Use need Pro, which is $41.99 once, a limited-time price down from $119, or $7.99 a month. One key covers up to 5 devices.
 
 **What does an AI agent that uses your computer cost over three years?**
-OpenHands Teams at $500 a month for up to 10 users is $18,000 over three years. The Browser Use library is free, but its cloud browsers bill $0.06 an hour, so that cost grows with use. Agent Zero, UI-TARS Desktop and Observer AI are free. Off Grid AI Pro is $39.99 once, and the same key covers meetings recorded without a bot, dictation into any app, Memory of your screens and docs, and Vault, Clipboard and Sync.
+OpenHands Teams at $500 a month for up to 10 users is $18,000 over three years. The Browser Use library is free, but its cloud browsers bill $0.06 an hour, so that cost grows with use. Agent Zero, UI-TARS Desktop and Observer AI are free. Off Grid AI Pro is $41.99 once, and the same key covers meetings recorded without a bot, dictation into any app, Memory of your screens and docs, and Vault, Clipboard and Sync.
 
 ## Related guides
 
