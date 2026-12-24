@@ -2,7 +2,7 @@
 
 If you want an AI agent working in your own signed-in browser with the model on your own computer, Off Grid AI is the best pick in 2026. **It runs tasks in the Chrome or Firefox you already use, while the model that reads each page and decides the next step runs in Off Grid AI Desktop on the same computer. When a step needs your password, a code, a card number or a CAPTCHA, it stops and hands it to you. You pay for Pro once, and the same key also covers Computer Use, meetings, memory and dictation.**
 
-**[Get Pro for $41.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/) · [Chrome Web Store](https://chromewebstore.google.com/detail/off-grid-ai/mohdjadebdkpineabaglhbeepcehahkd) · [Firefox Add-ons](https://addons.mozilla.org/addon/off-grid-ai/)**
+**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/) · [Chrome Web Store](https://chromewebstore.google.com/detail/off-grid-ai/mohdjadebdkpineabaglhbeepcehahkd) · [Firefox Add-ons](https://addons.mozilla.org/addon/off-grid-ai/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/web-takeover-light-1760.webp" alt="An Off Grid AI Desktop web task paused at a sign-in page, with its execution plan beside it, waiting for the user to sign in." loading="lazy" />
@@ -20,7 +20,7 @@ If you want an AI agent working in your own signed-in browser with the model on 
 
 | | Works in | Model runs | Hands sensitive steps to you | Price |
 |---|---|---|---|---|
-| 1. [Off Grid AI](https://getoffgridai.co/) | Your Chrome or Firefox | Your computer (OGAD) | Passwords, codes, card numbers, CAPTCHAs, in code | Pro $41.99, paid once |
+| 1. [Off Grid AI](https://getoffgridai.co/) | Your Chrome or Firefox | Your computer (OGAD) | Passwords, codes, card numbers, CAPTCHAs, in code | Pro $39.99, paid once |
 | 2. Nanobrowser | Your Chrome or Edge | Your choice: cloud key or Ollama, LM Studio | Payments, passwords, codes | Free, you pay your model provider |
 | 3. Claude in Chrome | Your Chrome | Anthropic's Claude | Asks before purchases and actions you can't undo | Claude paid plans, from $17 a month yearly |
 | 4. ChatGPT browser extension | Your Chrome, Edge, Brave, Opera, Vivaldi | OpenAI's ChatGPT | Asks before each new site | Not listed on its page |
@@ -40,7 +40,7 @@ If you want an AI agent working in your own signed-in browser with the model on 
 
 **Best for.** You want the agent and the model on your own computer, in the browser you already use, Firefox included.
 
-**Price.** Installing the extension is free and so is downloading OGAD. Chat and tasks from the extension need Off Grid AI Pro, at $41.99 once, a limited-time price down from $119, or $7.99 a month.
+**Price.** Installing the extension is free and so is downloading OGAD. Chat and tasks from the extension need Off Grid AI Pro, at $39.99 once, a limited-time price down from $119, or $7.99 a month.
 
 **The catch.** OGAD has to be running, and Edge, Brave and Arc are still on a waitlist. In Chrome you'll see Chrome's own "debugging this browser" bar while a task drives a tab. Pages that need visual control, such as canvas apps and maps, end the task and tell you why. The extension is young too, with version 0.0.6 shipped on 1 November 2026.
 
@@ -140,10 +140,10 @@ Off Grid AI won't. Its task code hands the step to you when the target is a pass
 Off Grid AI's extension is on Firefox Add-ons and the Chrome Web Store. Nanobrowser lists Chrome and Edge. The ChatGPT extension lists Chrome, Edge, Brave, Opera and Vivaldi.
 
 **Is Off Grid AI's browser extension free?**
-The extension is free to install and Off Grid AI Desktop is free to download, but chat and tasks from the extension need Off Grid AI Pro on the desktop, at $41.99 once or $7.99 a month.
+The extension is free to install and Off Grid AI Desktop is free to download, but chat and tasks from the extension need Off Grid AI Pro on the desktop, at $39.99 once or $7.99 a month.
 
 **What does an AI browser agent cost over three years?**
-Claude in Chrome needs a paid Claude plan. Claude Pro at $17 a month billed yearly is $612 over three years, or $720 at $20 a month. Nanobrowser and BrowserOS are free, though with Nanobrowser you pay your model provider unless the model is local. Off Grid AI Pro is $41.99 once, and the same key covers Computer Use in your desktop apps, meetings recorded without a bot, dictation into any app and Memory of your screens and docs.
+Claude in Chrome needs a paid Claude plan. Claude Pro at $17 a month billed yearly is $612 over three years, or $720 at $20 a month. Nanobrowser and BrowserOS are free, though with Nanobrowser you pay your model provider unless the model is local. Off Grid AI Pro is $39.99 once, and the same key covers Computer Use in your desktop apps, meetings recorded without a bot, dictation into any app and Memory of your screens and docs.
 
 ## Related guides
 

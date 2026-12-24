@@ -4,7 +4,7 @@
 
 Grammarly reads what you type on its servers. Its [privacy policy](https://superhuman.com/legal/privacy-policy), now published by Superhuman, says it processes "your user content" to give writing suggestions. Every app below can do the checking on your own machine instead.
 
-**[Get Pro for $41.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/articles/scribe-notes/scribe-fix-card-1600.webp" alt="Scribe's fix card on a Mac: an underlined their, with the suggestion there and a Tab key hint." loading="lazy" />
@@ -15,7 +15,7 @@ Grammarly reads what you type on its servers. Its [privacy policy](https://super
 
 | | Price | Devices | Checks on your computer | Works in other apps | AI rewrites on your computer |
 |---|---|---|---|---|---|
-| [Off Grid AI Pro](https://getoffgridai.co/pro/) (Scribe) | $41.99 once, up to 5 devices | Mac (Apple silicon), Windows, Linux, plus iPhone and Android | Yes | Yes, plus one shortcut everywhere | Yes, with a local chat model and your style guide |
+| [Off Grid AI Pro](https://getoffgridai.co/pro/) (Scribe) | $39.99 once, up to 5 devices | Mac (Apple silicon), Windows, Linux, plus iPhone and Android | Yes | Yes, plus one shortcut everywhere | Yes, with a local chat model and your style guide |
 | Harper | Free, open source (Apache-2.0) | Mac app; browser and editor plugins everywhere | Yes | On Mac, and through its browser and editor plugins | No AI rewrites |
 | Apple Writing Tools | Included with macOS | Macs with Apple Intelligence (M1 or later) | On-device, with larger requests on Apple's Private Cloud Compute | Yes, in most places you write | On-device or Private Cloud Compute |
 | Writing Tools (open source) | Free (GPL-3.0) | Windows, Mac (macOS 14+), Linux | Only with a local model you set up | Yes, select and press Ctrl+Space | Only if you point it at Ollama or llama.cpp |
@@ -33,7 +33,7 @@ Inside OGAD, a **Rewrite** card offers **Improve**, **Clearer**, **Shorter**, **
 
 **Private by design.** The Scribe screen says it: "Writing help in every text box. It runs on this computer; your writing never leaves it." It skips password fields, password managers, terminals and code editors.
 
-**What you need.** OGAD 0.0.57 or later and Off Grid AI Pro: $41.99 once, a limited-time price down from $119, or $7.99 a month. The same payment covers meetings without a bot, dictation, screen memory and Notes. Setup guides for [Mac](https://getoffgridai.co/articles/how-to-check-grammar-and-spelling-in-every-app-on-your-mac-in-2026-private-on-device/), [Windows](https://getoffgridai.co/articles/how-to-check-grammar-and-spelling-in-every-app-on-windows-in-2026-private-on-device/) and [Linux](https://getoffgridai.co/articles/how-to-check-grammar-and-spelling-in-every-app-on-linux-in-2026-private-on-device/).
+**What you need.** OGAD 0.0.57 or later and Off Grid AI Pro: $39.99 once, a limited-time price down from $119, or $7.99 a month. The same payment covers meetings without a bot, dictation, screen memory and Notes. Setup guides for [Mac](https://getoffgridai.co/articles/how-to-check-grammar-and-spelling-in-every-app-on-your-mac-in-2026-private-on-device/), [Windows](https://getoffgridai.co/articles/how-to-check-grammar-and-spelling-in-every-app-on-windows-in-2026-private-on-device/) and [Linux](https://getoffgridai.co/articles/how-to-check-grammar-and-spelling-in-every-app-on-linux-in-2026-private-on-device/).
 
 **Best for.** Anyone who writes all day in many apps and wants grammar checks, rewrites and their own voice, with nothing uploaded.
 

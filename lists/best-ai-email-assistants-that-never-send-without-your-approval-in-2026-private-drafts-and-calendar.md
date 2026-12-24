@@ -2,7 +2,7 @@
 
 The best AI email assistant that never sends without your approval, if privacy matters to you, is Off Grid AI Desktop (OGAD) Pro. **It reads Gmail, Outlook and your calendars with a model on your own computer, writes the draft you ask for, and sends only when you tell it to. Anything it suggests on its own waits for your yes. You pay for it once, and the same key also covers meetings, memory, dictation and sync.**
 
-**[Get Pro for $41.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
+**[Get Pro for $39.99 once](https://getoffgridai.co/pro/#buy) · [Download Off Grid AI](https://getoffgridai.co/download/)**
 
 <figure>
   <img src="https://getoffgridai.co/assets/img/home/app/act-approvals-light-1760.webp" alt="Actions in Off Grid AI Desktop with three pending approvals: a Google Calendar invite, a Linear issue and a Gmail email sharing a board brief, each with Review in Chat and Reject." loading="lazy" />
@@ -20,7 +20,7 @@ The best AI email assistant that never sends without your approval, if privacy m
 
 | | Sends on its own? | Where the AI reads your mail | Calendar | Price |
 |---|---|---|---|---|
-| 1. [Off Grid AI Pro](https://getoffgridai.co/pro/) | No. It sends when you ask; its own suggestions wait for your yes | Your computer, local model | Reads Google primary and Outlook calendars; adds Apple Calendar (Mac) or Outlook (Windows) events, and Google events through Web Use | $41.99, paid once, or $7.99 a month |
+| 1. [Off Grid AI Pro](https://getoffgridai.co/pro/) | No. It sends when you ask; its own suggestions wait for your yes | Your computer, local model | Reads Google primary and Outlook calendars; adds Apple Calendar (Mac) or Outlook (Windows) events, and Google events through Web Use | $39.99, paid once, or $7.99 a month |
 | 2. Superhuman Mail | "Never sent automatically" (Auto Drafts) | Cloud; Anthropic and OpenAI listed as subprocessors | Calendar and scheduling | Business $33 a member a month, yearly |
 | 3. Jace | Not by default; auto-send is opt-in | Cloud | Calendars and scheduling | From $20 a month, yearly |
 | 4. Fyxer | No for replies; meeting recaps can go out if you choose | Fyxer's servers | Not listed in detail | Free plan; Pro $37 a month, yearly |
@@ -28,7 +28,7 @@ The best AI email assistant that never sends without your approval, if privacy m
 | 6. Shortwave | Not stated for the assistant | Cloud; Claude models | Checks availability, sends invites | Business $30 a seat a month |
 | 7. Gemini in Gmail | Not stated; inbox changes wait for your confirmation | Google's cloud | Proposes times, adds events to primary calendar | Needs a Google AI or Workspace plan |
 
-*Rival facts from each product's own pages, linked in each section. "Not stated" and "not listed" mean the product's own pages don't say. Off Grid AI Pro is paid once, with no subscription unless you pick monthly. Its $41.99 is a limited-time lifetime price, down from $119.*
+*Rival facts from each product's own pages, linked in each section. "Not stated" and "not listed" mean the product's own pages don't say. Off Grid AI Pro is paid once, with no subscription unless you pick monthly. Its $39.99 is a limited-time lifetime price, down from $119.*
 
 ## 1. Off Grid AI Pro
 
@@ -40,7 +40,7 @@ The best AI email assistant that never sends without your approval, if privacy m
 
 **Best for.** Client, legal or personal mail you don't want read by any AI company.
 
-**Price.** $41.99 once for lifetime access, a limited-time price down from $119, or $7.99 a month. No account.
+**Price.** $39.99 once for lifetime access, a limited-time price down from $119, or $7.99 a month. No account.
 
 **The catch.** Chat runs what you ask for straight away, so ask for a draft when you want a draft. The connectors read Google's primary calendar only, and on Linux there's no mail or calendar tool. Reading mail needs the internet, and Google setup can ask you to create your own Google Cloud sign-in client. OGAD runs on Mac (Apple silicon), Windows and Linux. See [how to read Gmail and draft replies with local AI](https://getoffgridai.co/articles/how-to-read-gmail-and-draft-replies-with-local-ai-on-your-mac-in-2026/) and [how to find emails across Gmail and Outlook](https://getoffgridai.co/articles/how-to-find-emails-across-gmail-and-outlook-with-one-local-ai-assistant-in-2026/).
 
@@ -132,10 +132,10 @@ Yes. Gmail, Outlook and your calendars are online services, so reading them need
 Yes. When you ask in Chat, it adds events to Apple Calendar on a Mac, and creates Outlook events and tasks on Windows. With Web Use it can add an event in your own signed-in Google Calendar tab. The Google and Microsoft connections themselves only read your calendars.
 
 **What do AI email assistants cost in 2026?**
-On 14 November 2026, Off Grid AI Pro is $41.99 once or $7.99 a month. Superhuman Business is $33 a member a month billed yearly. Jace starts at $20 a month billed yearly. Shortwave Business is $30 a seat a month. Fyxer Pro is $37 a month billed yearly. Lindy Team starts at $29.99 a month.
+On 14 November 2026, Off Grid AI Pro is $39.99 once or $7.99 a month. Superhuman Business is $33 a member a month billed yearly. Jace starts at $20 a month billed yearly. Shortwave Business is $30 a seat a month. Fyxer Pro is $37 a month billed yearly. Lindy Team starts at $29.99 a month.
 
 **What does an AI email assistant cost over three years?**
-Superhuman Business at $33 a member a month billed yearly is $1,188 over three years. Fyxer Pro at $37 a month billed yearly is $1,332. Shortwave Business at $30 a seat a month is $1,080, Lindy Team from $29.99 a month is at least $1,079.64, and Jace Plus at $20 a month billed yearly is $720. Off Grid AI Pro is $41.99 once, and the same key covers meetings recorded without a bot, dictation into any app, Memory of your screens and docs, and Reflect.
+Superhuman Business at $33 a member a month billed yearly is $1,188 over three years. Fyxer Pro at $37 a month billed yearly is $1,332. Shortwave Business at $30 a seat a month is $1,080, Lindy Team from $29.99 a month is at least $1,079.64, and Jace Plus at $20 a month billed yearly is $720. Off Grid AI Pro is $39.99 once, and the same key covers meetings recorded without a bot, dictation into any app, Memory of your screens and docs, and Reflect.
 
 ## Related guides
 
