@@ -123,6 +123,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | App | Platforms | Transcribes on your computer | Price | Best for |
 |---|---|---|---|---|
+| [DictaFlow](https://dictaflow.io) | Mac, Windows, iPhone, iPad, Android | Yes with Pro on supported devices; free dictation and AI cleanup use the cloud | Free (2,000 cloud words per 30 days); Pro $9/month or $84/year direct | Hold-to-talk dictation and Windows Typing Mode for many Citrix and RDP setups |
 | [Off Grid AI Pro](https://getoffgridai.co/pro/) | Mac (Apple silicon), Windows x64, Linux x64 | Yes (Whisper or Qwen3-ASR) | One payment of $39.99 right now (regular $119), or $7.99/month, up to 5 devices | Dictation plus meetings and memory, paid once |
 | Handy | Mac, Windows, Linux | Yes (Whisper, Parakeet) | Free, MIT licence | Free, open-source dictation |
 | Superwhisper | Mac, Windows, Linux, iOS, Android | Yes, or cloud models | Free; Pro $8.49/month, $84.99/year or $249.99 once | Polish and phone apps |
