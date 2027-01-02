@@ -4,7 +4,7 @@ If every model in your stack comes from one hub, that hub is a single point of f
 
 The best Hugging Face alternative in 2026 is **Off Grid AI**, if you want to keep the model on your own device or hold your own key, with open-source code and no lock-in. The free apps run open models on your phone and computer, and Off Grid AI Boost is a flat-price API for open models. For a big download library, Ollama and ModelScope come next.
 
-Boost is a pre-order now, with API keys from January 2027.
+Boost is live, and your API key is ready right after you pay.
 
 **[See the free apps](https://getoffgridai.co/download/)** · **[See the Boost plans](https://getoffgridai.co/boost/)**
 
@@ -19,7 +19,7 @@ You probably don't need to leave Hugging Face. You need a second place to get an
 
 | | Best for | Price | You keep the model or hold the key? | Open source? |
 |---|---|---|---|---|
-| 1. [Off Grid AI](https://getoffgridai.co/) | Running open models on your own devices, plus a flat-price API | Apps free. Boost from $4.99 a month (cohort 1), pre-order now, API key by January 2027; limits not yet published | Apps: model on your device. Boost: your own key | Apps yes (MIT mobile, AGPL-3.0 desktop). Boost serving code will be open source |
+| 1. [Off Grid AI](https://getoffgridai.co/) | Running open models on your own devices, plus a flat-price API | Apps free. Boost from $4.99 a month, live now | Apps: model on your device. Boost: your own key | Apps yes (MIT mobile, AGPL-3.0 desktop). Boost serving code will be open source |
 | 2. Ollama | A local model runner with its own library, plus a cloud | Local free. Cloud Pro $20 a month with $60 of credit | Local: model on your computer. Cloud: your key | Yes, MIT |
 | 3. ModelScope | Downloading open models, Qwen especially | Free to download | Model on your disk | Library yes, Apache 2.0 |
 | 4. Kaggle Models | Downloading models and trying them in free notebooks | Free to download | Model on your disk | kagglehub library yes, Apache 2.0 |
@@ -49,18 +49,18 @@ We didn't rank on model count. Hugging Face beats everyone here on that, and we 
 
 **Boost.** Hosted inference for open models, including Qwen 3.8 and DeepSeek V4.1 Flash, on our own GPUs. One API key works for every model on Boost, at one fixed price with no per-token meter. We don't keep your prompts or train on them. The serving code will be open source, so you'll be able to move to your own hardware if you want to leave.
 
-| Boost plan | Cohort 1 | Regular | Limits |
+| Plan | Price now, locked in | Regular | Usage every month |
 |---|---|---|---|
-| A | $4.99 a month | $9.99 a month | Limits not yet published |
-| B (recommended) | $9.99 a month | $19.99 a month | Limits not yet published |
-| C | $49.99 a month | $99.99 a month | Limits not yet published |
-| D | $99.99 a month | $199.99 a month | Limits not yet published |
+| Starter | $4.99 a month (50% off) | $9.99 a month | $9.99 |
+| Plus (recommended) | $9.99 a month (50% off) | $19.99 a month | $19.99 |
+| Max | $44.99 a month (55% off) | $99.99 a month | $99.99, plus new models first |
+| Ultra | $89.99 a month (55% off) | $199.99 a month | $199.99, plus new models first |
 
-Cohort 1 pays half for as long as they stay. Cohort 2 gets 25% off and cohort 3 gets 10% off. Yearly costs 10 months' price, so you get two months free. More in [a flat-price, private API for open models](https://getoffgridai.co/articles/a-flat-price-private-api-for-open-models-in-2026-qwen-and-deepseek-with-no-per-token-bills/).
+Top up any time you need more. Yearly costs 10 months' price, so you get two months free. More in [a flat-price, private API for open models](https://getoffgridai.co/articles/a-flat-price-private-api-for-open-models-in-2026-qwen-and-deepseek-with-no-per-token-bills/).
 
 **Best for.** People who want their models on their own devices, and an API they can leave without rewriting anything.
 
-**The catch.** The apps run what your device can hold, so the biggest models need Boost or another host. Boost isn't live. It's a pre-order now, API key by January 2027, and the page doesn't say how much use each plan includes. The serving code isn't released yet.
+**The catch.** The apps run what your device can hold, so the biggest models need Boost or another host. Boost's serving code isn't released yet.
 
 ## 2. Ollama
 
@@ -173,7 +173,7 @@ Nothing on this list replaces all of that. Use these alternatives as a second pl
 ## Which should you pick?
 
 - **You want models on your own phone and computer:** the free Off Grid AI apps.
-- **You want a flat monthly API bill and your own key:** Off Grid AI Boost, if you can wait for January 2027.
+- **You want a flat monthly API bill and your own key:** Off Grid AI Boost, from $4.99 a month.
 - **You want local models behind a command line:** Ollama.
 - **You want a second source for Qwen:** ModelScope.
 - **You want to try a model in a free notebook:** Kaggle Models.
@@ -198,10 +198,10 @@ Nvidia says it will stay open, keep its brand and won't require Nvidia chips. Th
 
 ### Is Off Grid AI Boost live?
 
-No. You can pre-order now, and your API key arrives by January 2027. Limits not yet published.
+Yes. Your API key is ready right after you pay. Each plan comes with usage worth its full regular price every month: $9.99 on Starter, $19.99 on Plus, $99.99 on Max and $199.99 on Ultra, counted at each model's token rate. Top up any time you need more.
 
 ### Is GitHub Models still available?
 
 No. GitHub retired it on 30 July 2026 and points people to Azure AI Foundry and GitHub Copilot.
 
-**[Pre-order Off Grid AI Boost](https://getoffgridai.co/boost/)**
+**[Get Off Grid AI Boost](https://getoffgridai.co/boost/)**
