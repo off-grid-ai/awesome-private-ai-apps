@@ -1,6 +1,6 @@
 # Best OpenRouter Alternatives With a Monthly Subscription in 2026 (One Key, One Bill)
 
-Per-token billing is fine until an agent loop runs all night, or a batch job retries a few thousand times, and the bill is different every month. If you want one API key for open models and a bill you know in advance, the best OpenRouter alternative in 2026 is **Off Grid AI Boost**. It has a fixed monthly price with no credit meter, from $4.99, and it promises not to keep or train on your prompts. It's a pre-order now, and the API key arrives by January 2027.
+Per-token billing is fine until an agent loop runs all night, or a batch job retries a few thousand times, and the bill is different every month. If you want one API key for open models and a bill you know in advance, the best OpenRouter alternative in 2026 is **Off Grid AI Boost**. It has a fixed monthly price with no credit meter, from $4.99, and it promises not to keep or train on your prompts. It's live, and your API key is ready right after you pay.
 
 **[See the Boost plans](https://getoffgridai.co/boost/)**
 
@@ -9,7 +9,7 @@ Per-token billing is fine until an agent loop runs all night, or a batch job ret
 | Option | How you pay | Price a month | Usage limits | Models | Your prompts | Status |
 |---|---|---|---|---|---|---|
 | OpenRouter (for reference) | Credits, plus a 5.5% fee when you buy them | No plan | Free models: 50 requests a day, or 1,000 after buying $10 of credit; 20 a minute | 600+ | Not trained on; zero retention is a setting | Live |
-| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | Fixed monthly or yearly price | $4.99 to $99.99 (cohort 1) | Limits not yet published | Open models; the page names Qwen 3.8 and DeepSeek V4.1 Flash | Not kept or trained on (stated promise) | Pre-order now, API key by January 2027 |
+| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | Fixed monthly or yearly price | $4.99 to $89.99 (50% to 55% off) | Usage worth the regular price, refilled monthly | Open models, including Qwen 4, Qwen 3.8 27B, GLM 5.3 Flash and DeepSeek V4.1 Flash | Not kept or trained on | Live now, API key right after you pay |
 | 2. NanoGPT PRO | Fixed monthly price | $12 | 60M input tokens a week, 100 images a day | GLM, DeepSeek, Kimi, MiniMax, MiMo, Qwen | Not stored by default; model providers follow their own policies | Live |
 | 3. Hugging Face PRO | Subscription with $2 of credit, then per token | $9 | Set by each provider | 200+ | Set by each provider | Live |
 | 4. Synthetic | Fixed monthly price | $9, $30 or $90 | Weekly credit limits; amounts not published | DeepSeek V4.1 Flash, Qwen3.8-27B, GLM, Kimi | Homepage says never stored; an older policy allowed 14 days | Live |
@@ -24,21 +24,21 @@ Per-token billing is fine until an agent loop runs all night, or a batch job ret
 4. **Entry price.** What the cheapest plan costs.
 5. **One key for every kind of model.** Text, vision, voice and images without a second account.
 
-Boost comes first because it's the only option here that meets the first three and has the lowest entry price, and it lists every kind of model on one key. It's also the only one you can't call yet, and its limits aren't published. If you need to ship this week, start at #2.
+Boost comes first because it's the only option here that meets the first three and has the lowest entry price, and it lists every kind of model on one key.
 
 ## 1. Off Grid AI Boost
 
 **Best for:** devs who want one key for open models and the same bill every month, with privacy on by default.
 
-Boost is hosted inference for open models on Off Grid AI's own GPUs. One API key covers every model on Boost. The page names Qwen 3.8 and DeepSeek V4.1 Flash "and more", and lists text, vision, speech, voice, embeddings, image and video. It doesn't yet say which Qwen 3.8 size, or which models launch with each modality. There's a longer write-up in [A flat-price, private API for open models](https://getoffgridai.co/articles/a-flat-price-private-api-for-open-models-in-2026-qwen-and-deepseek-with-no-per-token-bills/).
+Boost is hosted inference for open models on Off Grid AI's own GPUs. One API key covers every model on Boost. The page lists each model's token rate, including Qwen 4 35B A3B, Qwen 3.8 27B, GLM 5.3 Flash and DeepSeek V4.1 Flash, and covers text, vision, speech, voice, embeddings, image and video. There's a longer write-up in [A flat-price, private API for open models](https://getoffgridai.co/articles/a-flat-price-private-api-for-open-models-in-2026-qwen-and-deepseek-with-no-per-token-bills/).
 
-**Price.** Four plans, a month: $4.99, $9.99 (recommended), $49.99 and $99.99 for cohort 1, which is half the regular $9.99, $19.99, $99.99 and $199.99. Cohort 1 keeps half price for as long as they stay. Cohort 2 gets 25% off and cohort 3 gets 10% off. Yearly costs 10 months' price, so you get two months free. The "save 58%" on the page compares a cohort 1 year with 12 months at the regular price.
+**Price.** Four plans, a month. Starter $4.99 and Plus $9.99 are 50% off, Max $44.99 and Ultra $89.99 are 55% off, and your price is locked in for as long as you stay. Regular prices are $9.99, $19.99, $99.99 and $199.99. Yearly costs 10 months' price, so you get two months free. The "save up to 62%" on the page compares Ultra's year with 12 months at the regular price.
 
-**Limits.** Limits not yet published. There's nothing yet on requests, tokens, rate limits, concurrency or context length, and every plan lists the same inclusions.
+**Usage.** Each plan comes with usage worth its full regular price every month: $9.99 on Starter, $19.99 on Plus, $99.99 on Max and $199.99 on Ultra, counted at each model's token rate. Top up any time you need more.
 
-**Privacy.** "We don't keep your prompts or train on them." That's the stated promise. There's no separate Boost privacy policy or data agreement yet. The serving code will be open source, and no repo is linked yet.
+**Privacy.** We don't keep your prompts or train on them. The serving code will be open source.
 
-**Catches.** It's a pre-order. You pay now on Stripe, and your API key and plan start by January 2027. The page doesn't state a refund policy for pre-orders, so check before you pay.
+**Catches.** The serving code isn't released yet, and it isn't the lowest price per token on every model.
 
 **Source:** [getoffgridai.co/boost](https://getoffgridai.co/boost/)
 
@@ -98,7 +98,7 @@ Stay on OpenRouter if you need models none of these list, if the free daily requ
 
 ## Which should you pick?
 
-- **One key, a fixed bill and privacy by default, and January works:** pre-order [Off Grid AI Boost](https://getoffgridai.co/boost/) from $4.99.
+- **One key, a fixed bill and privacy by default:** [Off Grid AI Boost](https://getoffgridai.co/boost/) from $4.99.
 - **A flat plan today with published limits:** NanoGPT PRO at $12.
 - **The most open models with a small moving bill:** Hugging Face PRO at $9.
 - **The cheapest flat plan live now for coding agents:** Synthetic Go at $9, once you've checked its limits and privacy.
@@ -109,18 +109,18 @@ Stay on OpenRouter if you need models none of these list, if the free daily requ
 ## FAQ
 
 **Is there an OpenRouter alternative with a fixed monthly price?**
-Yes. Off Grid AI Boost (a pre-order, API key by January 2027), NanoGPT PRO, Synthetic and Featherless Chat all charge a fixed monthly price. Featherless Chat doesn't allow app or API traffic.
+Yes. Off Grid AI Boost (from $4.99), NanoGPT PRO, Synthetic and Featherless Chat all charge a fixed monthly price. Featherless Chat doesn't allow app or API traffic.
 
 **When can I call the Boost API?**
-It's a pre-order now. You pay today, and your API key arrives by January 2027, when your plan starts.
+Now. Your API key is ready right after you pay, and your plan starts that day.
 
-**What are Boost's rate limits?**
-Limits not yet published. The Boost page doesn't list requests, tokens, rate limits or context length for any plan yet.
+**How much use does each Boost plan include?**
+Each plan comes with usage worth its full regular price every month: $9.99 on Starter, $19.99 on Plus, $99.99 on Max and $199.99 on Ultra, counted at each model's token rate. Top up any time you need more.
 
 **Does Boost keep my prompts?**
-Boost's stated promise is "We don't keep your prompts or train on them." The serving code will be open source. There's no separate Boost privacy policy yet.
+No. We don't keep your prompts or train on them. The serving code will be open source.
 
 **Which option has the most models?**
 OpenRouter, with 600+, then Hugging Face Inference Providers with 200+.
 
-**[Pre-order Off Grid AI Boost](https://getoffgridai.co/boost/)**
+**[Get Off Grid AI Boost](https://getoffgridai.co/boost/)**

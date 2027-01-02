@@ -290,7 +290,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | Service | Price a month | What caps your use | Qwen and DeepSeek | Prompts stored? | Status |
 |---|---|---|---|---|---|
-| [Off Grid AI Boost](https://getoffgridai.co/boost/) | $4.99, $9.99, $49.99 or $99.99 (cohort 1); $9.99 to $199.99 regular | Limits not yet published | Qwen 3.8 and DeepSeek V4.1 Flash named | No (stated promise; Boost privacy policy to follow) | Pre-order now, API key by January 2027 |
+| [Off Grid AI Boost](https://getoffgridai.co/boost/) | $4.99, $9.99, $44.99 or $89.99 (50% to 55% off); $9.99 to $199.99 regular | Usage worth the regular price, refilled monthly | Qwen 4, Qwen 3.8 and DeepSeek V4.1 Flash | No | Live now, API key right after you pay |
 | Featherless | Chat $25 flat; Developer $50 in credits, billed per token | Chat: 4 concurrency units, 32K context, interactive use only | Qwen 3.6 and DeepSeek 4 families | No | Live |
 | NanoGPT | PRO $12 | 60M input tokens a week; 100 images a day; resets Monday | Yes, plus GLM, Kimi, MiniMax | Not by default | Live |
 | Synthetic | Go $9; Standard $30; Big $90 | Weekly credit limit; amount per plan not published | DeepSeek V4.1 Flash, Qwen3.8-27B | Homepage says no; an older policy allowed up to 14 days | Live |
@@ -303,7 +303,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | | Stores prompts? | Trains on them? | Price | Limits |
 |---|---|---|---|---|
-| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | No (a stated promise; the full policy comes with launch) | No (same) | From $4.99 a month, fixed. Pre-order now, API key by January 2027 | Limits not yet published |
+| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | No | No | From $4.99 a month, fixed. Live now | Usage worth up to $199.99 a month, refilled monthly |
 | 2. DeepInfra | No | No | $0.098 / $0.294 | 200 requests at a time per model |
 | 3. Featherless | No | Not stated | Chat $25 a month flat; Developer $50 a month in credits | Chat: 4 concurrency units, 32K context, people only |
 | 4. Fireworks | No, by default | Not stated | $0.30 / $1.20 | Not on the pricing page |
@@ -320,7 +320,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | | How you pay | Entry price a month | Limits | Qwen and DeepSeek | Your prompts |
 |---|---|---|---|---|---|
-| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | Fixed price. Pre-order now, API key by January 2027 | [$4.99](https://getoffgridai.co/boost/) (cohort 1; $9.99 regular) | Limits not yet published | Qwen 3.8, DeepSeek V4.1 Flash | Stated promise: not kept or trained on |
+| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | Fixed price. Live now | [$4.99](https://getoffgridai.co/boost/) ($9.99 regular) | Usage worth $9.99 a month on the $4.99 plan | Qwen 4, Qwen 3.8, DeepSeek V4.1 Flash | Not kept or trained on |
 | 2. NanoGPT | Subscription | $12 (PRO) | 60M input tokens a week, output free on included models, resets Monday | Both | Not stored by default, no training; model providers follow their own policies |
 | 3. DeepInfra | Per token | No plan. DeepSeek V4.1 Flash $0.098 in / $0.294 out per 1M | 200 requests at a time per model | Both | Not stored or trained on |
 | 4. Featherless | Subscription for chat, per token for apps | $25 (Chat); Developer from $50 | Chat: 4 concurrency units, 32K context, interactive use only | Qwen 3.6 and DeepSeek 4 families | Not collected or stored; training not mentioned |
@@ -335,7 +335,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | Option | How you pay | Price a month | Usage limits | Models | Your prompts | Status |
 |---|---|---|---|---|---|---|
 | OpenRouter (for reference) | Credits, plus a 5.5% fee when you buy them | No plan | Free models: 50 requests a day, or 1,000 after buying $10 of credit; 20 a minute | 600+ | Not trained on; zero retention is a setting | Live |
-| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | Fixed monthly or yearly price | $4.99 to $99.99 (cohort 1) | Limits not yet published | Open models; the page names Qwen 3.8 and DeepSeek V4.1 Flash | Not kept or trained on (stated promise) | Pre-order now, API key by January 2027 |
+| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | Fixed monthly or yearly price | $4.99 to $89.99 (50% to 55% off) | Usage worth the regular price, refilled monthly | Open models, including Qwen 4, Qwen 3.8 27B, GLM 5.3 Flash and DeepSeek V4.1 Flash | Not kept or trained on | Live now, API key right after you pay |
 | 2. NanoGPT PRO | Fixed monthly price | $12 | 60M input tokens a week, 100 images a day | GLM, DeepSeek, Kimi, MiniMax, MiMo, Qwen | Not stored by default; model providers follow their own policies | Live |
 | 3. Hugging Face PRO | Subscription with $2 of credit, then per token | $9 | Set by each provider | 200+ | Set by each provider | Live |
 | 4. Synthetic | Fixed monthly price | $9, $30 or $90 | Weekly credit limits; amounts not published | DeepSeek V4.1 Flash, Qwen3.8-27B, GLM, Kimi | Homepage says never stored; an older policy allowed 14 days | Live |
@@ -348,7 +348,7 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 
 | | Best for | Price | You keep the model or hold the key? | Open source? |
 |---|---|---|---|---|
-| 1. [Off Grid AI](https://getoffgridai.co/) | Running open models on your own devices, plus a flat-price API | Apps free. Boost from $4.99 a month (cohort 1), pre-order now, API key by January 2027; limits not yet published | Apps: model on your device. Boost: your own key | Apps yes (MIT mobile, AGPL-3.0 desktop). Boost serving code will be open source |
+| 1. [Off Grid AI](https://getoffgridai.co/) | Running open models on your own devices, plus a flat-price API | Apps free. Boost from $4.99 a month, live now | Apps: model on your device. Boost: your own key | Apps yes (MIT mobile, AGPL-3.0 desktop). Boost serving code will be open source |
 | 2. Ollama | A local model runner with its own library, plus a cloud | Local free. Cloud Pro $20 a month with $60 of credit | Local: model on your computer. Cloud: your key | Yes, MIT |
 | 3. ModelScope | Downloading open models, Qwen especially | Free to download | Model on your disk | Library yes, Apache 2.0 |
 | 4. Kaggle Models | Downloading models and trying them in free notebooks | Free to download | Model on your disk | kagglehub library yes, Apache 2.0 |

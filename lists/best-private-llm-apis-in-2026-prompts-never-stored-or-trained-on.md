@@ -1,8 +1,8 @@
 # Best Private LLM APIs in 2026 (Prompts Never Stored or Trained On)
 
-You wire an agent to an open model, it loops overnight, and two things bite. The bill is different every month, and you're not sure who kept the prompts, which held your users' data and your code. The best private LLM API for that in 2026 is **Off Grid AI Boost**, because it promises to never store or train on your prompts, charges a fixed monthly price, and its serving code will be open source. If you need something live today, DeepInfra doesn't store or train either, and it's the cheapest per token.
+You wire an agent to an open model, it loops overnight, and two things bite. The bill is different every month, and you're not sure who kept the prompts, which held your users' data and your code. The best private LLM API for that in 2026 is **Off Grid AI Boost**, because it promises to never store or train on your prompts, charges a fixed monthly price, and its serving code will be open source. If you'd rather pay per token, DeepInfra doesn't store or train either, and it's the cheapest per token.
 
-Boost is a pre-order now, with API keys from January 2027.
+Boost is live, and your API key is ready right after you pay.
 
 **[See the Boost plans](https://getoffgridai.co/boost/)**
 
@@ -12,7 +12,7 @@ Boost is a pre-order now, with API keys from January 2027.
 
 | | Stores prompts? | Trains on them? | Price | Limits |
 |---|---|---|---|---|
-| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | No (a stated promise; the full policy comes with launch) | No (same) | From $4.99 a month, fixed. Pre-order now, API key by January 2027 | Limits not yet published |
+| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | No | No | From $4.99 a month, fixed. Live now | Usage worth up to $199.99 a month, refilled monthly |
 | 2. DeepInfra | No | No | $0.098 / $0.294 | 200 requests at a time per model |
 | 3. Featherless | No | Not stated | Chat $25 a month flat; Developer $50 a month in credits | Chat: 4 concurrency units, 32K context, people only |
 | 4. Fireworks | No, by default | Not stated | $0.30 / $1.20 | Not on the pricing page |
@@ -36,24 +36,24 @@ I didn't rank on model count or price per token. Several providers below beat Bo
 
 ## 1. Off Grid AI Boost
 
-Hosted inference for open models on our own GPUs, with one API key for every model. The [Boost page](https://getoffgridai.co/boost/) names Qwen 3.8 (it doesn't say which size yet) and DeepSeek V4.1 Flash, and lists text, vision, speech, voice, embeddings, image and video.
+Hosted inference for open models on our own GPUs, with one API key for every model. The [Boost page](https://getoffgridai.co/boost/) lists Qwen 4 35B A3B, Qwen 3.8 27B, GLM 5.3 Flash and DeepSeek V4.1 Flash, and covers text, vision, speech, voice, embeddings, image and video.
 
-**Privacy.** "We don't keep your prompts or train on them" is Boost's stated promise. The full policy comes with launch, so there's no Boost privacy policy or data agreement to read yet. The serving code will be open source, so you'll be able to audit how prompts are handled and self-host if you want to leave.
+**Privacy.** We don't keep your prompts or train on them. The serving code will be open source, so you'll be able to audit how prompts are handled and self-host if you want to leave.
 
-**Price.** One fixed price, monthly or yearly, with no per-token meter. Cohort 1 pays half the regular price for as long as they stay. Cohort 2 gets 25% off and cohort 3 gets 10% off.
+**Price.** One fixed price, monthly or yearly, with no per-token meter. Your price is locked in for as long as you stay, and you can top up any time.
 
-| Plan | Cohort 1 | Regular | Limits |
+| Plan | Price now, locked in | Regular | Usage every month |
 |---|---|---|---|
-| A | $4.99 a month | $9.99 a month | Limits not yet published |
-| B (recommended) | $9.99 a month | $19.99 a month | Limits not yet published |
-| C | $49.99 a month | $99.99 a month | Limits not yet published |
-| D | $99.99 a month | $199.99 a month | Limits not yet published |
+| Starter | $4.99 a month (50% off) | $9.99 a month | $9.99 |
+| Plus (recommended) | $9.99 a month (50% off) | $19.99 a month | $19.99 |
+| Max | $44.99 a month (55% off) | $99.99 a month | $99.99, plus new models first |
+| Ultra | $89.99 a month (55% off) | $199.99 a month | $199.99, plus new models first |
 
-Yearly costs 10 months' price, so you get two months free. The Boost page shows "save 58%" because it compares a cohort 1 year with 12 months at the regular price.
+Yearly costs 10 months' price, so you get two months free. The "save up to 62%" on the page compares Ultra's year with 12 months at the regular price.
 
 **Best for.** Agents and apps that send prompts you'd rather nobody kept, where you want the same bill every month.
 
-**The catch.** It isn't live. You pre-order now and your API key arrives by January 2027. The page doesn't say how much use each plan includes, and the four plans list the same features. The serving code isn't released yet. There's more on how it works in [a flat-price, private API for open models](https://getoffgridai.co/articles/a-flat-price-private-api-for-open-models-in-2026-qwen-and-deepseek-with-no-per-token-bills/).
+**The catch.** The serving code isn't released yet. There's more on how it works in [a flat-price, private API for open models](https://getoffgridai.co/articles/a-flat-price-private-api-for-open-models-in-2026-qwen-and-deepseek-with-no-per-token-bills/).
 
 ## 2. DeepInfra
 
@@ -139,7 +139,7 @@ No API beats a model on your own machine, because the prompt never leaves it. Th
 
 ## Which should you pick?
 
-- **Fixed bill and a no-storage promise:** Off Grid AI Boost, if you can wait for January 2027.
+- **Fixed bill and a no-storage promise:** Off Grid AI Boost, from $4.99 a month.
 - **Private and live today, cheapest per token:** DeepInfra.
 - **Hardware isolation for sensitive prompts:** Chutes, on its TEE models.
 - **Zero retention by default in production:** Fireworks.
@@ -150,13 +150,13 @@ No API beats a model on your own machine, because the prompt never leaves it. Th
 ## FAQ
 
 **Which LLM API doesn't store or train on prompts?**
-DeepInfra and NanoGPT both say they don't store prompts by default or train on them. Fireworks has zero retention by default, and Featherless doesn't store prompts. Off Grid AI Boost promises not to store or train, and its full policy comes with launch.
+DeepInfra and NanoGPT both say they don't store prompts by default or train on them. Fireworks has zero retention by default, and Featherless doesn't store prompts. Off Grid AI Boost doesn't store prompts or train on them.
 
 **Is Off Grid AI Boost live?**
-No. You can pre-order now, and your API key arrives by January 2027. Your plan starts then.
+Yes. Your API key is ready right after you pay, and your plan starts that day.
 
 **How much use does each Boost plan include?**
-Limits not yet published. The Boost page lists the same features on all four plans.
+Each plan comes with usage worth its full regular price every month: $9.99 on Starter, $19.99 on Plus, $99.99 on Max and $199.99 on Ultra, counted at each model's token rate. Top up any time you need more.
 
 **Is the Boost serving code open source?**
 Not yet. The serving code will be open source, so you can check it and self-host.
@@ -167,4 +167,4 @@ It doesn't train on them. Zero-retention routing is a setting, and without it yo
 **Is the DeepSeek API private?**
 No. DeepSeek stores data in China and may train on it unless you opt out by email.
 
-**[Pre-order Off Grid AI Boost](https://getoffgridai.co/boost/)**
+**[Get Off Grid AI Boost](https://getoffgridai.co/boost/)**

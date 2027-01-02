@@ -2,7 +2,7 @@
 
 You wire an open model into your app, an agent loop runs overnight, and the bill comes in different every month. Ollama Cloud softens that with a monthly credit, but it's still a meter, and its price table has no Qwen.
 
-If you want a fixed price instead, the best Ollama Cloud alternative in 2026 is **Off Grid AI Boost**. It starts at $4.99 a month, lists Qwen 3.8 and DeepSeek V4.1 Flash under one API key, and we don't keep your prompts or train on them. It's a pre-order now, API key by January 2027.
+If you want a fixed price instead, the best Ollama Cloud alternative in 2026 is **Off Grid AI Boost**. It starts at $4.99 a month, covers Qwen 4, Qwen 3.8 and DeepSeek V4.1 Flash under one API key, and we don't keep your prompts or train on them. It's live, and your API key is ready right after you pay.
 
 **[See the Boost plans](https://getoffgridai.co/boost/)**
 
@@ -16,7 +16,7 @@ That's a good deal if you burn a lot of DeepSeek. Pro's $60 buys about 105M toke
 
 | | How you pay | Entry price a month | Limits | Qwen and DeepSeek | Your prompts |
 |---|---|---|---|---|---|
-| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | Fixed price. Pre-order now, API key by January 2027 | [$4.99](https://getoffgridai.co/boost/) (cohort 1; $9.99 regular) | Limits not yet published | Qwen 3.8, DeepSeek V4.1 Flash | Stated promise: not kept or trained on |
+| 1. [Off Grid AI Boost](https://getoffgridai.co/boost/) | Fixed price. Live now | [$4.99](https://getoffgridai.co/boost/) ($9.99 regular) | Usage worth $9.99 a month on the $4.99 plan | Qwen 4, Qwen 3.8, DeepSeek V4.1 Flash | Not kept or trained on |
 | 2. NanoGPT | Subscription | [$12](https://nano-gpt.com/pricing) (PRO) | 60M input tokens a week, output free on included models, resets Monday | Both | Not stored by default, no training; model providers follow their own policies |
 | 3. DeepInfra | Per token | [No plan](https://deepinfra.com/pricing). DeepSeek V4.1 Flash $0.098 in / $0.294 out per 1M | 200 requests at a time per model | Both | Not stored or trained on |
 | 4. Featherless | Subscription for chat, per token for apps | [$25](https://featherless.ai/pricing) (Chat); Developer from $50 | Chat: 4 concurrency units, 32K context, interactive use only | Qwen 3.6 and DeepSeek 4 families | Not collected or stored; training not mentioned |
@@ -42,16 +42,16 @@ Per-token services rank below subscriptions here, even where their tokens cost l
 Hosted inference for open models on Off Grid AI's own GPUs. One API key works for every model on Boost, including Qwen 3.8 and DeepSeek V4.1 Flash, across text, vision, speech, voice, embeddings, images and video. You pay one price a month or a year, so a retry loop doesn't change the bill.
 
 - **Best for:** a fixed bill and Qwen under one key, if you can wait until January.
-- **Price:** cohort 1 pays half price for as long as they stay: $4.99, $9.99 (recommended), $49.99 or $99.99 a month. Regular prices are $9.99, $19.99, $99.99 and $199.99. Cohort 2 gets 25% off, cohort 3 gets 10% off. Yearly costs 10 months' price, which is two months free ($49.90 a year on the $4.99 plan).
-- **Limits:** not yet published. The page doesn't say how many requests or tokens a plan covers, or what separates the four plans, so we can't tell you how $4.99 of Boost compares with $60 of Ollama credit.
-- **Privacy:** "We don't keep your prompts or train on them" is Boost's stated promise. A Boost privacy policy is still to come. The serving code will be open source; no repo is linked yet.
-- **The catch:** it's a pre-order. You pay now, your key arrives by January 2027 and your plan starts then. Nobody can use it yet, us included in this review. The page doesn't say which size of Qwen 3.8 you get, and the site terms don't cover Boost pre-orders yet.
+- **Price:** Starter $4.99 and Plus $9.99 are 50% off, Max $44.99 and Ultra $89.99 are 55% off, and your price is locked in for as long as you stay. Regular prices are $9.99, $19.99, $99.99 and $199.99. Yearly costs 10 months' price, which is two months free ($49.90 a year on Starter).
+- **Usage:** each plan comes with usage worth its full regular price every month: $9.99 on Starter, $19.99 on Plus, $99.99 on Max and $199.99 on Ultra, counted at each model's token rate. Top up any time you need more.
+- **Privacy:** we don't keep your prompts or train on them. The serving code will be open source.
+- **The catch:** the serving code isn't released yet, and it isn't the lowest price per token on every model.
 
 Source: [the Boost page](https://getoffgridai.co/boost/). Longer version: [our flat-price API explainer](https://getoffgridai.co/articles/a-flat-price-private-api-for-open-models-in-2026-qwen-and-deepseek-with-no-per-token-bills/).
 
 ## 2. NanoGPT
 
-A subscription that puts many open models behind one key: GLM, DeepSeek, Kimi, MiniMax, MiMo and Qwen. Of everything here, it's the closest to Boost, and it's live.
+A subscription that puts many open models behind one key: GLM, DeepSeek, Kimi, MiniMax, MiMo and Qwen. Of everything here, it's the closest to Boost.
 
 - **Best for:** a fixed monthly price with Qwen and DeepSeek today.
 - **Price:** PRO is $12 a month. It was $8 until 12 May 2026.
@@ -111,7 +111,6 @@ Source: [Groq rate limits](https://console.groq.com/docs/rate-limits).
 
 ## Who should stay on Ollama Cloud
 
-- **You need it working today.** Ollama Pro is live. Boost keys arrive by January 2027.
 - **You use a lot of DeepSeek.** Pro's $60 of credit buys about 105M tokens of DeepSeek V4.1 Flash, or about 210M off-peak.
 - **You need more requests at once.** Max is $100 a month for $300 of credit and 10 requests at a time.
 - **Its privacy terms suit you.** Ollama says prompt and response data is never logged or trained on. Its servers are mainly in the US, sometimes in Europe.
@@ -124,7 +123,7 @@ Local Ollama is free on your own machine. So are the Off Grid AI apps, which run
 
 ## Which should you pick?
 
-- **A fixed bill with Qwen, from $4.99, and you can wait until January 2027:** Off Grid AI Boost.
+- **A fixed bill with Qwen, from $4.99:** Off Grid AI Boost.
 - **A fixed bill with Qwen today:** NanoGPT.
 - **The cheapest tokens at high volume:** DeepInfra.
 - **Chatting with lots of open models, no app:** Featherless Chat.
@@ -136,7 +135,7 @@ Local Ollama is free on your own machine. So are the Off Grid AI apps, which run
 ## FAQ
 
 **Is there an Ollama Cloud alternative with a flat price?**
-Yes. Off Grid AI Boost is a fixed monthly price from $4.99 (cohort 1). It's a pre-order now, API key by January 2027, and its limits aren't published yet. NanoGPT PRO is $12 a month and live today.
+Yes. Off Grid AI Boost is a fixed monthly price from $4.99 (50% off), with usage worth $9.99 a month on that plan. NanoGPT PRO is $12 a month.
 
 **Does Ollama Cloud have Qwen?**
 Its price table on 16 November 2026 lists DeepSeek V4.1 Flash and V4 Pro, and no Qwen.
@@ -145,12 +144,12 @@ Its price table on 16 November 2026 lists DeepSeek V4.1 Flash and V4 Pro, and no
 About 105M tokens of DeepSeek V4.1 Flash at standard prices with 70% input and 30% output, or about 210M fully off-peak. The credit resets monthly and doesn't roll over.
 
 **When can I use Off Grid AI Boost?**
-You can pre-order now. Your API key arrives by January 2027, and your plan starts then.
+Now. Your API key is ready right after you pay, and your plan starts that day.
 
 **Is Boost's yearly plan cheaper?**
-Yearly costs 10 months' price, so you get two months free. The "save 58%" on the Boost page compares a cohort 1 year with 12 months at the regular price.
+Yearly costs 10 months' price, so you get two months free. The "save up to 62%" on the page compares Ultra's year with 12 months at the regular price.
 
 **Is local Ollama free?**
 Yes. It runs on your own computer and costs nothing per token. The Off Grid AI apps are free too, on desktop and phone.
 
-**[Pre-order Off Grid AI Boost at cohort 1 prices](https://getoffgridai.co/boost/)**
+**[Get Off Grid AI Boost](https://getoffgridai.co/boost/)**

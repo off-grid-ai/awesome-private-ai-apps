@@ -1,6 +1,6 @@
 # Best Flat-Rate APIs for Open Models in 2026 (No Per-Token Bills)
 
-Per-token pricing is fine until an agent loop retries all night, or a batch job doubles your context, and the bill is different every month. If you'd rather know the number before the month starts, our pick is **Off Grid AI Boost**. It's the only one here with all five of these for apps: a fixed monthly price with no credit meter, entry from $4.99, prompts never stored or trained on, one API key for every model and modality, and serving code that will be open source. It's a pre-order now, with your API key by January 2027.
+Per-token pricing is fine until an agent loop retries all night, or a batch job doubles your context, and the bill is different every month. If you'd rather know the number before the month starts, our pick is **Off Grid AI Boost**. It's the only one here with all five of these for apps: a fixed monthly price with no credit meter, entry from $4.99, prompts never stored or trained on, one API key for every model and modality, and serving code that will be open source. It's live, and your API key is ready right after you pay.
 
 **[See the Boost plans →](https://getoffgridai.co/boost/)**
 
@@ -9,7 +9,7 @@ Per-token pricing is fine until an agent loop retries all night, or a batch job 
 
 | Service | Price a month | What caps your use | Qwen and DeepSeek | Prompts stored? | Status |
 |---|---|---|---|---|---|
-| [Off Grid AI Boost](https://getoffgridai.co/boost/) | $4.99, $9.99, $49.99 or $99.99 (cohort 1); $9.99 to $199.99 regular | Limits not yet published | Qwen 3.8 and DeepSeek V4.1 Flash named | No (stated promise; Boost privacy policy to follow) | Pre-order now, API key by January 2027 |
+| [Off Grid AI Boost](https://getoffgridai.co/boost/) | $4.99, $9.99, $44.99 or $89.99 (50% to 55% off); $9.99 to $199.99 regular | Usage worth the regular price, refilled monthly | Qwen 4, Qwen 3.8 and DeepSeek V4.1 Flash | No | Live now, API key right after you pay |
 | [Featherless](https://featherless.ai/pricing) | Chat $25 flat; Developer $50 in credits, billed per token | Chat: 4 concurrency units, 32K context, interactive use only | Qwen 3.6 and DeepSeek 4 families | No | Live |
 | [NanoGPT](https://nano-gpt.com/pricing) | PRO $12 | 60M input tokens a week; 100 images a day; resets Monday | Yes, plus GLM, Kimi, MiniMax | Not by default | Live |
 | [Synthetic](https://synthetic.new/pricing) | Go $9; Standard $30; Big $90 | Weekly credit limit; amount per plan not published | DeepSeek V4.1 Flash, Qwen3.8-27B | Homepage says no; an older policy allowed up to 14 days | Live |
@@ -28,7 +28,7 @@ I wanted a plan I could point an app or an agent at without watching a meter. I 
 4. **One API key for every model and modality**, so text, vision, speech, images and video sit behind one base URL and one bill.
 5. **Serving code you can read**, or will be able to.
 
-I also checked Qwen and DeepSeek support, since that's what most of us want from an open-model API. I didn't compare token volume, because Boost hasn't published its limits and I won't guess at them.
+I also checked Qwen and DeepSeek support, since that's what most of us want from an open-model API. I didn't compare token volume, because each service counts usage its own way.
 
 ## 1. Off Grid AI Boost
 
@@ -36,12 +36,12 @@ I also checked Qwen and DeepSeek support, since that's what most of us want from
 
 Boost is hosted inference for open models on our own GPUs. One API key covers every model on it, including Qwen 3.8 and DeepSeek V4.1 Flash, across text, vision, speech, voice, embeddings, images and video. You pay one flat price, monthly or yearly, so a runaway loop doesn't change the bill.
 
-- **Price:** cohort 1 pays $4.99, $9.99 (recommended), $49.99 or $99.99 a month, and keeps that price for as long as they stay. Regular prices are $9.99, $19.99, $99.99 and $199.99. Cohort 2 gets 25% off and cohort 3 gets 10% off.
-- **Yearly:** you pay 10 months' price, so two months are free. The page's "save 58%" compares a cohort 1 year with 12 months at the regular price.
-- **Limits:** not yet published. The page doesn't say what separates the four plans.
-- **Privacy:** "We don't keep your prompts or train on them." That's our stated promise. A Boost privacy policy hasn't been published yet.
+- **Price:** Starter $4.99 and Plus $9.99 are 50% off, Max $44.99 and Ultra $89.99 are 55% off, and your price is locked in for as long as you stay. Regular prices are $9.99, $19.99, $99.99 and $199.99.
+- **Yearly:** you pay 10 months' price, so two months are free. The "save up to 62%" on the page compares Ultra's year with 12 months at the regular price.
+- **Usage:** each plan comes with usage worth its full regular price every month: $9.99 on Starter, $19.99 on Plus, $99.99 on Max and $199.99 on Ultra, counted at each model's token rate. Top up any time you need more.
+- **Privacy:** we don't keep your prompts or train on them.
 - **Open source:** the serving code will be open source. No repo is out yet.
-- **Status:** pre-order now on Stripe, API key by January 2027. The page doesn't say which Qwen 3.8 size you get.
+- **Status:** live. Your API key is ready right after you pay.
 
 More detail in the [Boost explainer](https://getoffgridai.co/articles/a-flat-price-private-api-for-open-models-in-2026-qwen-and-deepseek-with-no-per-token-bills/). Source: [getoffgridai.co/boost](https://getoffgridai.co/boost/).
 
@@ -101,7 +101,7 @@ Awan LLM caps requests, not tokens. Core is $5 a month with 20 requests a minute
 
 ## Which should you pick?
 
-- **You want one fixed bill for open models in your app, and can wait until January:** Off Grid AI Boost, from $4.99 a month in cohort 1.
+- **You want one fixed bill for open models in your app:** Off Grid AI Boost, from $4.99 a month.
 - **You want a fixed price today and you'll only chat:** Featherless Chat at $25.
 - **You want the biggest allowance you can see in writing for about $12:** NanoGPT PRO.
 - **You want DeepSeek and Qwen for coding under $10 today:** Synthetic Go at $9.
@@ -111,10 +111,10 @@ Awan LLM caps requests, not tokens. Core is $5 a month with 20 requests a minute
 ## FAQ
 
 **Is Off Grid AI Boost available now?**
-It's a pre-order now. You pay today, and your API key arrives by January 2027. Your plan starts then.
+Yes. Your API key is ready right after you pay, and your plan starts that day.
 
 **What are Boost's usage limits?**
-Limits are not yet published. The page doesn't list requests, tokens, concurrency or context length for any plan.
+Each plan comes with usage worth its full regular price every month: $9.99 on Starter, $19.99 on Plus, $99.99 on Max and $199.99 on Ultra, counted at each model's token rate. Top up any time you need more.
 
 **Does Boost run Qwen and DeepSeek?**
 Yes. The page names Qwen 3.8 and DeepSeek V4.1 Flash "and more." It doesn't say which Qwen 3.8 size.
@@ -123,9 +123,9 @@ Yes. The page names Qwen 3.8 and DeepSeek V4.1 Flash "and more." It doesn't say 
 No. Its pricing page says monthly plans are no longer sold. It's pay per token now.
 
 **What does Boost's yearly plan save?**
-Yearly costs 10 months' price, which is two months free. The "save 58%" on the page compares a cohort 1 year with a year at the regular monthly price.
+Yearly costs 10 months' price, which is two months free. The "save up to 62%" on the page compares Ultra's year with 12 months at the regular price.
 
 **Will Boost store my prompts?**
-Our stated promise is "We don't keep your prompts or train on them." A Boost privacy policy will follow.
+No. We don't keep your prompts or train on them.
 
-**[Pre-order Off Grid AI Boost →](https://getoffgridai.co/boost/)**
+**[Get Off Grid AI Boost →](https://getoffgridai.co/boost/)**
