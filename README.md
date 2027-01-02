@@ -278,11 +278,12 @@ Use it, share it, copy the tables. If something's wrong or missing, [open an iss
 | | Local address | OpenAI routes on its own docs | Images route | Platforms | Licence and cost |
 |---|---|---|---|---|---|
 | 1. [Off Grid AI Desktop](https://getoffgridai.co/desktop/) | `127.0.0.1:7878/v1` | Chat with vision, completions, embeddings, transcriptions, speech, images, models | Yes | Mac (Apple silicon), Windows x64, Linux x64 | Free, AGPL-3.0 |
-| 2. Ollama | `localhost:11434/v1` | Chat, completions, embeddings, responses, speech, transcriptions, translations, models | Not listed | macOS, Windows, Linux | Free, MIT |
-| 3. LM Studio | `localhost:1234/v1` in its examples | Chat with images, completions, embeddings, responses, models | Not listed | Apple silicon Mac, Windows x64 and ARM, Linux x64 and ARM64 | Free, including at work |
-| 4. llama.cpp (llama-server) | `127.0.0.1:9931` | Chat, completions, responses, embeddings, rerank, speech for audio models | Not listed | Any; Metal, CUDA, HIP, Vulkan, SYCL, CPU | Free, MIT |
-| 5. vLLM | `localhost:8000/v1` in its examples | Chat, completions, responses, embeddings, transcriptions, translations | Not listed | NVIDIA, AMD, Intel GPUs; Apple silicon via vLLM-Metal; CPU | Free, Apache-2.0 |
-| 6. Jan | `127.0.0.1:1337/v1` | Chat completions documented | Not listed | Windows, macOS, Linux | Free, Apache 2.0 |
+| 2. [OGAI-E](https://github.com/off-grid-ai/ogai-e) | `127.0.0.1:17878/v1` | Chat with vision, embeddings, rerank, transcriptions, speech, images, videos, models | Yes | Mac, Windows, Linux | Free, MIT |
+| 3. Ollama | `localhost:11434/v1` | Chat, completions, embeddings, responses, speech, transcriptions, translations, models | Not listed | macOS, Windows, Linux | Free, MIT |
+| 4. LM Studio | `localhost:1234/v1` in its examples | Chat with images, completions, embeddings, responses, models | Not listed | Apple silicon Mac, Windows x64 and ARM, Linux x64 and ARM64 | Free, including at work |
+| 5. llama.cpp (llama-server) | `127.0.0.1:9931` | Chat, completions, responses, embeddings, rerank, speech for audio models | Not listed | Any; Metal, CUDA, HIP, Vulkan, SYCL, CPU | Free, MIT |
+| 6. vLLM | `localhost:8000/v1` in its examples | Chat, completions, responses, embeddings, transcriptions, translations | Not listed | NVIDIA, AMD, Intel GPUs; Apple silicon via vLLM-Metal; CPU | Free, Apache-2.0 |
+| 7. Jan | `127.0.0.1:1337/v1` | Chat completions documented | Not listed | Windows, macOS, Linux | Free, Apache 2.0 |
 
 [Full list with sources](lists/best-ways-to-run-local-ai-models-behind-an-openai-compatible-api-in-2026-no-api-key-no-cloud.md) · [Read on dev.to](https://dev.to/alichherawalla/best-ways-to-run-local-ai-models-behind-an-openai-compatible-api-in-2026-no-api-key-no-cloud-28ag)
 
